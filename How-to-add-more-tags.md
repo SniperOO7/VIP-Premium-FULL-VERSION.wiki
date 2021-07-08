@@ -1,4 +1,4 @@
-# CREATING OWN NADE MODELS
+# CREATING OWN TAGS
 
 - I will now show you example how to add new tag to your tag menus.
 - You can find it in the file "sourcemod/configs/vip_premium/menus.cfg"
