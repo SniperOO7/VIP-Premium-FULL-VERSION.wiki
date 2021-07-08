@@ -17,6 +17,7 @@
 - "position" - almost in every case it mean positions of model/thing
 - "angles" - almost in every case it mean angles of model/thing
 - "id/color/names" - some configs use ID or COLOR or NAMES, it's depending on type of the plugin
+- etc...
 
 ***
 
