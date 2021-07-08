@@ -9,9 +9,9 @@
 
 # INSTRUCTIONS
 **You have to stick to the formation of the file:**
-- "SteamId" - steamid of the player
-- "days" - amount of days that will player get VIP
-- "VIP-TYPE" - type of VIP (1 = VIP, 2 = VIP+)
+- "SteamId" - steamid of the player (in our example we will get it from payment system)
+- "days" - amount of days that will player get VIP (this will be predefined and depending on how much customer payed)
+- "VIP-TYPE" - type of VIP (1 = VIP, 2 = VIP+) (this will be predefined and depending on how much customer payed)
 
 ***
 
