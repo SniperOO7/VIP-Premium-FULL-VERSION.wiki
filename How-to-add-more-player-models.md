@@ -19,7 +19,7 @@
 "11" //Model ID
 {
 	"name" 		"SWAT variant G"
-	"modelpath" "models/player/custom_player/legacy/ctm_swat_variantg.mdl"
+	"modelpath"     "models/player/custom_player/legacy/ctm_swat_variantg.mdl"
 	"side" 		"BOTH"
 	"viptype" 	"1"
 }
