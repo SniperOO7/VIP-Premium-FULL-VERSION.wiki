@@ -3,6 +3,7 @@
 - If you want something disable/enable you have to look in cfg files
 - Every thing in cfg have own instructions, so I will not write here everything
 - Cfg files will be automaticly created after you will put the plugin to the server and restart server or change the map
+- Some "cvars" are just 1 (on) or 0 (disabled) and some can have greated number (like how many times can player use it)
 - [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Change-others-configs-files#INSTRUCTIONS)
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Change-others-configs-files#EXAMPLES)
 
@@ -27,21 +28,13 @@
 
 # EXAMPLES
 ```
-"255,255,255" //Color of glows (don't use spacer!)
-{
-	"name"			"Color of Glow [WHITE]"
-}
+// How many times can VIP player spawn ball
+// -
+// Default: "3"
+sm_ball_times "3"
 
-"0" //ID of sound
-{
-	"name" 			"Hastala Vista Baby" //NAME OF EFFECT
-	"soundpath" 	"music/VIP/sound1.mp3" //PATH OF SOUND (DON'T USE 'SOUND/' BEFORE PATH)
-	"viptype" 		"1" //TYPE OF VIP (0 = PLAYER, VIP = 1, VIP+ = 2)
-}
-
-"1" //ID
-{
-	"name" 		"Baloons" //NAME OF EFFECT
-	"viptype" 	"1" //TYPE OF VIP (0 = PLAYER, VIP = 1, VIP+ = 2)
-}
+// 2 = only VIP+ player will get it, 1 = VIP+ or VIP player will get it
+// -
+// Default: "1"
+sm_ball_typeofvip "1"
 ```
