@@ -13,4 +13,5 @@
 - [How to add pet](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets)
 - [How to add particles](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles)
 - [How to add more models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-player-models)
+- [How to add more nade models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-nade-models)
 - [How to add new line to vip settings](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-new-line-to-vip-settings)
