@@ -17,7 +17,7 @@
 ```
 "hit_volume" //DON'T CHANGE THIS
 {
-	"#format"	"{1:i}" //VOLUME IN PERCENT
+	"#format"	"{1:i}"                                                         //VOLUME IN PERCENT
 	"en"		"You chosen {green}{1} percent{default} volume fot hit effect!" //TEXT THAT WILL BE SHOWN
 }
 ```
