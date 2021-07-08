@@ -4,6 +4,7 @@
 - You have to always write in column "Pet id" id of the pet and it have to be greater than previous number
 - [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets#INSTRUCTIONS)
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets#EXAMPLE)
+- [Result](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets#RESULT)
 
 # INSTRUCTIONS
 **You have to stick to the formation of the file:**
