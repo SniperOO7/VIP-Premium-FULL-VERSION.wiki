@@ -1,7 +1,7 @@
 # CREATING OWN PETS
 
 - I will now show you example how to add new pet to your pet menus.
-- You have to always write in collumm "Pet id" id of the pet and it have to be greater than previous number
+- You have to always write in column "Pet id" id of the pet and it have to be greater than previous number
 - [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets#INSTRUCTIONS)
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets#EXAMPLE)
 
