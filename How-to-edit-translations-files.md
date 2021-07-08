@@ -1,0 +1,23 @@
+# CREATING AUTOMATIC VIP
+
+- I will now show you how to edit translations files
+- Plugin have 3 translations files: VIP-Premium.txt (main plugin), VIP-Premium_Modules.txt (modules), VIP-Premium_Store.txt (store)
+- You can all edit them and change the language
+- [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#INSTRUCTIONS)
+- [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#EXAMPLE)
+
+# INSTRUCTIONS
+**You have to stick to the formation of the file:**
+- "#format" - formating of the text
+- "en"      - text that will be writen
+
+***
+
+# EXAMPLE
+```
+"hit_volume" //DON'T CHANGE THIS
+{
+	"#format"	"{1:i}" //VOLUME IN PERCENT
+	"en"		"You chosen {green}{1} percent{default} volume fot hit effect!" //TEXT THAT WILL BE SHOWN
+}
+```
