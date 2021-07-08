@@ -1,22 +1,43 @@
-		"1" //Pet id (max. number is 25!)
-		{
-			//YOU DON'T HAVE TO USE THEM ALL, IF YOU DON'T WANT TO USE IT, LEFT IT EMPTY
-			"name" "Ungandan" //NAME OF PET
-			"model" "models/invex/pets/ugandan_knuckles/ugandan_commandah.mdl" //MODEL OF PET
-			"position" "50.0;0.0;0.0" //DON'T USE SPACER!
-			"angles" "0.0;70.0;0.0" //DON'T USE SPACER!
-			"run" "run" //RUN ANIMATION
-			"idle" "idle" //IDLE ANIMATION
-            "idle2" "" //SECOND IDLE ANIMATION
-			"spawn" "" //SPAWN ANIMATION
-			"death" "" //DEATH ANIMATION
-			"run_sound" "" //RUN SOUND (USE PATH WITHOUT 'sound/')
-			"idle_sound" "" //IDLE SOUND (USE PATH WITHOUT 'sound/')
-            "idle2_sound" "" //SECOND IDLE SOUND (USE PATH WITHOUT 'sound/')
-			"spawn_sound" "" //SPAWN SOUND (USE PATH WITHOUT 'sound/')
-			"death_sound" "" //DEATH SOUND (USE PATH WITHOUT 'sound/')
-			"animationcooldown" "2" //ANIMATION COOLDOWN OF IDLE & RUN
-			"scale" "0.0" //SIZE OF MODEL (SOME MODELS CAN'T HAVE -> THEN USE 0.0)
-			"viptype" "1" //TYPE OF VIP (0 = PLAYER, VIP = 1, VIP+ = 2)
-            "coins" "0" //AMOUT OF COINS, THAT WILL PET COST (0 = DISABLED PRICE)
-		}
+- I will now show you example how to add new pet to your pet menus.
+- You have to always write in collumm "Pet id" id of the pet and it have to be greater than previous number
+- You have to stick to the formation of the file:
+- "name" - it's a name that will be displayed in the menu
+- "model" - path of the model
+- "position" - position of the pet 
+- "angles" - angles of the pet 
+- "run" - run animation of the pet
+- "idle" - idle animation of the pet
+- "idle2" - second idle animation of the pet
+- "spawn" - spawn animation of the pet
+- "death" - death animation of the pet
+- "run_sound" - sound when pet running 
+- "idle_sound" - sound of pet idle animation
+- "idle2_sound" - sound of pet second idle animation
+- "spawn_sound" - sound of pet spawn animation
+- "death_sound" - sound of pet death animation
+- "animationcooldown" - cooldown of animation in seconds
+- "scale" - scale of the model
+- "viptype" - type of vip, who can use it (0 = PLAYER, VIP = 1, VIP+ = 2)
+- "coins" - price of the pet (0 = don't have a price)
+
+"9" //Pet id
+{
+	"name" "Baby Winter Wywern"
+	"model" "models/courier/baby_winter_wyvern/baby_winter_wyvern_csgo.mdl"
+	"position" "50.0;0.0;0.0"
+	"angles" "0.0;0.0;0.0"
+	"run" "run"
+	"idle" "idle"
+	"idle2" "idle_headshake" 
+	"spawn" "spawn"
+	"death" "death"
+	"run_sound" ""
+	"idle_sound" "" 
+	"idle2_sound" "pets/baby_winter_wyvern/idle_headshake.mp3"
+	"spawn_sound" "pets/baby_winter_wyvern/spawn.mp3"
+	"death_sound" "pets/baby_winter_wyvern/death.mp3"
+	"animationcooldown" "4"
+	"scale" "0.0"
+	"viptype" "1"
+	"coins" "40"
+}
