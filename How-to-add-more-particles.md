@@ -2,7 +2,7 @@
 
 - I will now show you example how to add particle to your models menu.
 - You have to find file "sourcemod/configs/vip_premium/modules/particles_modules.cfg"
-- Name of the particle have to be from the "invexparticles2.pcf" file, custom name will not work (you can find all names here ([Click here](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/blob/master/full-description/particles_list.md)
+- Name of the particle have to be from the "invexparticles2.pcf" file, custom name will not work (you can find all names here ([Click here](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/blob/master/full-description/particles_list.md))
 - [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#INSTRUCTIONS)
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#EXAMPLE)
 - [Result](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#RESULT)
