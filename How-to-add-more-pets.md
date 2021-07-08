@@ -20,24 +20,24 @@
 - "viptype" - type of vip, who can use it (0 = PLAYER, VIP = 1, VIP+ = 2)
 - "coins" - price of the pet (0 = don't have a price)
 
-"9" //Pet id
-{
-	"name" "Baby Winter Wywern"
-	"model" "models/courier/baby_winter_wyvern/baby_winter_wyvern_csgo.mdl"
-	"position" "50.0;0.0;0.0"
-	"angles" "0.0;0.0;0.0"
-	"run" "run"
-	"idle" "idle"
-	"idle2" "idle_headshake" 
-	"spawn" "spawn"
-	"death" "death"
-	"run_sound" ""
-	"idle_sound" "" 
-	"idle2_sound" "pets/baby_winter_wyvern/idle_headshake.mp3"
-	"spawn_sound" "pets/baby_winter_wyvern/spawn.mp3"
-	"death_sound" "pets/baby_winter_wyvern/death.mp3"
-	"animationcooldown" "4"
-	"scale" "0.0"
-	"viptype" "1"
-	"coins" "40"
-}
+`"9" //Pet id`
+`{`
+	`"name" "Baby Winter Wywern"`
+	`"model" "models/courier/baby_winter_wyvern/baby_winter_wyvern_csgo.mdl"`
+	`"position" "50.0;0.0;0.0"`
+	`"angles" "0.0;0.0;0.0"`
+	`"run" "run"`
+	`"idle" "idle"`
+	`"idle2" "idle_headshake" `
+	`"spawn" "spawn"`
+	`"death" "death"`
+	`"run_sound" ""`
+	`"idle_sound" "" `
+	`"idle2_sound" "pets/baby_winter_wyvern/idle_headshake.mp3"`
+	`"spawn_sound" "pets/baby_winter_wyvern/spawn.mp3"`
+	`"death_sound" "pets/baby_winter_wyvern/death.mp3"`
+	`"animationcooldown" "4"`
+	`"scale" "0.0"`
+	`"viptype" "1"`
+	`"coins" "40"`
+`}`
