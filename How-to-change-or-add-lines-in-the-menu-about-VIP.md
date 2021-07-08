@@ -29,7 +29,6 @@
 		"name"		"I hope this will help you"
 	}
 }
-}
 ```
 # RESULT
-![Result](https://i.imgur.com/emlwHdg.gif)
+![Result](https://i.imgur.com/FDQOHvw.gif)
