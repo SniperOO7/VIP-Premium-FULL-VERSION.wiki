@@ -2,8 +2,8 @@
 
 - I will now show you example how to add player model to your models menu.
 - You have to always write in collumm "Model ID" id of the model and it have to be greater than previous number
-- [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets#INSTRUCTIONS)
-- [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets#EXAMPLE)
+- [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-player-models#INSTRUCTIONS)
+- [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-player-models#EXAMPLE)
 
 # INSTRUCTIONS
 **You have to stick to the formation of the file:**
