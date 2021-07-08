@@ -6,7 +6,8 @@
 
 - Welcome to the VIP-Premium-FULL-VERSION wiki!
 - I will post here some tutorials how to edit the plugin and other files in the plugin..
-- Tutorials:
+
+**Tutorials:**
 - [How to add particle](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles)
 - [How to add pet](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets)
 - [How to add more models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-player-models)
