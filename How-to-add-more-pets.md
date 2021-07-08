@@ -20,6 +20,9 @@
 - "scale" - scale of the model
 - "viptype" - type of vip, who can use it (0 = PLAYER, VIP = 1, VIP+ = 2)
 - "coins" - price of the pet (0 = don't have a price)
+
+***
+
 ```
 "9"
 {
