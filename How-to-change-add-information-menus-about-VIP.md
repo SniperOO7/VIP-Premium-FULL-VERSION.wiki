@@ -1,0 +1,35 @@
+# CREATING NEW LINES IN MENU
+
+- I will now show you example how to add new thing to the menu
+- You have to find file "sourcemod/configs/vip_premium/menus.cfg"
+- You have to always write in column "ID" id of the thing in menu and it have to be greater than previous number
+- [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets#INSTRUCTIONS)
+- [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets#EXAMPLE)
+- [Result](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets#RESULT)
+
+# INSTRUCTIONS
+**You have to stick to the formation of the file:**
+- "name" - it's a name that will be displayed in the menu
+
+***
+
+# EXAMPLE
+```
+"VIP_benefits" //VIP benefits menu 
+{
+	"9" //ID
+	{
+		"name"		"Hi, this is test"
+	}
+}
+"VIPplus_benefits" //VIP+ benefits menu
+{
+	"9" //ID
+	{
+		"name"		"I hope this will help you"
+	}
+}
+}
+```
+# RESULT
+![Result](https://i.imgur.com/emlwHdg.gif)
