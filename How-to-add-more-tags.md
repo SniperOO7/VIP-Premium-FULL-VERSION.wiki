@@ -4,7 +4,7 @@
 - You can find it in the file "sourcemod/configs/vip_premium/menus.cfg"
 - You have to find column with name "Tag_Menus"
 - Now you can create your own tag, second column is "ID" (use greated number then previous)
-- [Colors](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Colors-list)
+- You can find all names of particles here ([Click here](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Colors-list))
 - [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-tags#INSTRUCTIONS)
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-tags#EXAMPLE)
 - [Result](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-tags#RESULT)
