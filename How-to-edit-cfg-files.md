@@ -4,6 +4,7 @@
 - Every thing in cfg have own instructions, so I will not write here everything
 - Cfg files will be automaticly created after you will put the plugin to the server and restart server or change the map
 - Some "cvars" are just 1 (on) or 0 (disabled) and some can have greated number (like how many times can player use it)
+- Don't use example, it's just there for example of cvar
 - [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Change-others-configs-files#INSTRUCTIONS)
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Change-others-configs-files#EXAMPLES)
 
