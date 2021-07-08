@@ -2,6 +2,7 @@
 
 - I will now show you example how to make automatic VIP
 - You will need: payment system that will allow you execute command on your server AND steamid of user
+- In my example you can see that customer have to pay 99 Czech Crounds to get VIP on 30 days (it will be automaticly executed)
 - Command that will be executed is: "sm_setvip"
 - [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#INSTRUCTIONS)
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#EXAMPLE)
