@@ -4,6 +4,7 @@
 - Name of the particle have to be from the "invexparticles2.pcf" file, custom name will not work
 - [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#INSTRUCTIONS)
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#EXAMPLE)
+- [Result](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#RESULT)
 
 # INSTRUCTIONS
 **You have to stick to the formation of the file:**
