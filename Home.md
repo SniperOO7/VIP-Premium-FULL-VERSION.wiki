@@ -7,6 +7,9 @@
 # Welcome:
 - Welcome to the VIP-Premium-FULL-VERSION wiki!
 - I will post here some tutorials how to edit the plugin and other files in the plugin..
+### Why I'm selling full version:
+- Because I'm putting there really huge effort to make new content and updates (2 year of updates and new content)
+- What I know, there is no better available VIP plugin on alliedmods or anywhere else and I want to offer you something that is easy to configure and setup
 
 # Tutorials:
 ### Editing config files:
