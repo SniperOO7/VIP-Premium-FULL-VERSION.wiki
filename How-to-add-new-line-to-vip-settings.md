@@ -4,8 +4,8 @@
 - You can find it in the file "sourcemod/configs/vip_premium/menus.cfg"
 - You have to find column with name "AddMenu"
 - Now you can create your own line, second column is command (in our example it will execute command "sm_particle")
-- [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-player-models#INSTRUCTIONS)
-- [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-player-models#EXAMPLE)
+- [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-new-line-to-vip-settings#INSTRUCTIONS)
+- [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-new-line-to-vip-settings#EXAMPLE)
 
 # INSTRUCTIONS
 **You have to stick to the formation of the file:**
