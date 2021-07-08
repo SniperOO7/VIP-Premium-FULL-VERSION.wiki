@@ -27,12 +27,14 @@
 {
 	"name"			"Color of Glow [WHITE]"
 }
+
 "0" //ID of sound
 {
 	"name" 			"Hastala Vista Baby" //NAME OF EFFECT
 	"soundpath" 	"music/VIP/sound1.mp3" //PATH OF SOUND (DON'T USE 'SOUND/' BEFORE PATH)
 	"viptype" 		"1" //TYPE OF VIP (0 = PLAYER, VIP = 1, VIP+ = 2)
 }
+
 "1" //ID
 {
 	"name" 		"Baloons" //NAME OF EFFECT
