@@ -3,7 +3,7 @@
 - I will now show you example how to add new line to your menu.
 - You can find it in the file "sourcemod/configs/vip_premium/menus.cfg"
 - You have to find column with name "AddMenu"
-- Now you can create your own line, second column is command (in our example it will execute command "sm_particle")
+- Now you can create your own line, second column is command (in our example it will execute command "sm_ball")
 - [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-new-line-to-vip-settings#INSTRUCTIONS)
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-new-line-to-vip-settings#EXAMPLE)
 
@@ -15,8 +15,8 @@
 
 # EXAMPLE
 ```
-"sm_particle" //command, that will be excecuted when someone select it in menu
+"sm_ball" //command, that will be excecuted when someone select it in menu
 {
-	"name"		"Particle Effects [Menu]"
+	"name"		"Spawn Ball [Command]"
 }
 ```
