@@ -24,6 +24,6 @@
 - [How to change or add lines in the menu about VIP](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-change-or-add-lines-in-the-menu-about-VIP)
 - [How to change others configs files](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-change-others-configs-files)
 ### Editing cfg files:
-- [How to change others cfg files](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-edit-cfg-files)
+- [How to edit cfg files](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-edit-cfg-files)
 ### Others:
 - [How to make automatic VIP](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-make-VIP-automatic)
