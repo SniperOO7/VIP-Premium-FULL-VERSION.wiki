@@ -1,7 +1,7 @@
 - I will now show you example how to add new pet to your pet menus.
 - You have to always write in collumm "Pet id" id of the pet and it have to be greater than previous number
 - You have to stick to the formation of the file:
-* - "name" - it's a name that will be displayed in the menu
+* "name" - it's a name that will be displayed in the menu
 * - "model" - path of the model
 * - "position" - position of the pet 
 * - "angles" - angles of the pet 
