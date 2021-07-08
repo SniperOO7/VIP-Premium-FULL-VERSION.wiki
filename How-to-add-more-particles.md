@@ -15,9 +15,9 @@
 
 # EXAMPLE
 ```
-"mix_rainbow5" //NAME OF PARTICLE
+"fire_trail_red" //NAME OF PARTICLE
 {
-	"name" "Mix Rainbow"
+	"name" "Fire Trail Red"
 	"viptype" "1"
 	"coins" "0"
 }
