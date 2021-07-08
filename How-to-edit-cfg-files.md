@@ -37,4 +37,9 @@ sm_ball_times "3"
 // -
 // Default: "1"
 sm_ball_typeofvip "1"
+
+// Infinity ammo for guns, 0 = disabled
+// -
+// Default: "1"
+sm_infinity_ammo_status "1"
 ```
