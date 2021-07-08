@@ -1,4 +1,4 @@
-# CREATING AUTOMATIC VIP
+# EDITING TRANSLATION FILES
 
 - I will now show you how to edit translations files
 - Plugin have 3 translations files: VIP-Premium.txt (main plugin), VIP-Premium_Modules.txt (modules), VIP-Premium_Store.txt (store)
