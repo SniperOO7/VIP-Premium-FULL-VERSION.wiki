@@ -1,6 +1,6 @@
 # EDITING TRANSLATION FILES
 
-- If you want change the language of the plugin, you have to edit translation files
+- If you want change the language of the plugin, you have to edit translation files or prefix of the plugin
 - I will now show you how to edit translations files
 - Plugin have 3 translations files: VIP-Premium.txt (main plugin), VIP-Premium_Modules.txt (modules), VIP-Premium_Store.txt (store)
 - You can all edit them and change the language
