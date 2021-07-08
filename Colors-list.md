@@ -1,5 +1,6 @@
 Color | ID
 --- | ---
+Red | {red}
 Darkred | {darkred}
 Lightred | {lightred}
 Bluegrey | {bluegrey}
