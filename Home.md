@@ -9,6 +9,7 @@
 - I will post here some tutorials how to edit the plugin and other files in the plugin..
 
 # Tutorials:
+### Editing config files:
 - [How to add pet](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets)
 - [How to add particles](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles)
 - [How to add more models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-player-models)
@@ -17,4 +18,5 @@
 - [How to add new tags](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-tags)
 - [How to change or add lines in the menu about VIP](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-change-or-add-lines-in-the-menu-about-VIP)
 - [How to change others configs file](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Change-others-configs-files)
+### Others:
 - [How to make automatic VIP](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-make-VIP-automatic)
