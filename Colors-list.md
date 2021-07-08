@@ -1,0 +1,16 @@
+Color | ID
+--- | ---
+Darkred | {darkred}
+Lightred | {lightred}
+Bluegrey | {bluegrey}
+Blue | {blue}
+Darkblue | {darkblue}
+Purple | {purple}
+Orchid | {orchid}
+Yellow | {yellow}
+Gold | {gold}
+Lightgreen | {lightgreen}
+Green | {green}
+Lime | {lime}
+Grey | {grey}
+Grey2 | {grey2}
