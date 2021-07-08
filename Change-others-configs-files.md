@@ -5,9 +5,8 @@
 - Almost every config have simillar structure and you don't need to look for the tutorial
 - Just follow the examples that I created and look in config files how they are formated (colors, paths, viptype, coins etc..)
 - Good luck with editing
-- [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#INSTRUCTIONS)
-- [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#EXAMPLES)
-- [Result](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#RESULT)
+- [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Change-others-configs-files#INSTRUCTIONS)
+- [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Change-others-configs-files#EXAMPLES)
 
 # INSTRUCTIONS
 **Examples what is used in configs:**
