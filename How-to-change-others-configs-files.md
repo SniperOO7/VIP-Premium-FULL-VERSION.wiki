@@ -1,4 +1,4 @@
-# CHANGING OTHER CFG FILES
+# CHANGING OTHER CONFIG FILES
 
 - I created many tutorials on wiki ,,How to edit configs files" 
 - Warning: don't use example (it's only here for example) !
