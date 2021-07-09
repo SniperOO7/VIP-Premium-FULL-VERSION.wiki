@@ -1,0 +1,14 @@
+# EDITING THE COSMETIC EFFECTS CONVARS
+ConVar | Description
+---|---
+`sm_custom_command_effect` | Custom commands for sparks menu
+`sm_custom_command_nadetrails` | Custom commands for nade trails
+`sm_custom_command_tracer` | Custom commands for tracer menu
+`sm_nade_trails` | Nade trails for VIP players<br />`1` = enabled<br />`0` = disabled
+`sm_nade_trails_typeof_vip` | Who can use nade trails ?<br />`2` = player with VIP+<br />`1` = player with VIP+ or VIP
+`sm_sparks` | Sparks for VIP players<br />`1` = enabled<br />`0` = disabled
+`sm_sparks_typeof_vip` | Who can use sparks ?<br />`2` = player with VIP+<br />`1` = player with VIP+ or VIP
+`sm_tracers_life` | Life of the tracer
+`sm_tracers_typeof_vip` | Who can use tracers ?<br />`2` = player with VIP+<br />`1` = player with VIP+ or VIP
+`sm_tracers_width` | Width of the tracer
+`sm_tracersmode` | Tracers for VIP players<br />`1` = enabled<br />`0` = disabled
