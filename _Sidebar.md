@@ -19,7 +19,7 @@
    * [Ball](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki)
    * [Playtime VIP](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki)
    * [Skybox](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki)
-   * [Cosmetic effects](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki)
+   * [Effects](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki)
    * [Gadgets](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki)
    * [Nades models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki)
    * [Reloadbar](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki)
