@@ -241,3 +241,8 @@ ConVar | Description
 `sm_vip_tag_chattags` | Chat tag for VIP players<br />`1` = enabled<br />`0` = disabled
 `sm_vip_tag_scoreboardtags` | Tags using<br />`2` = VIP can choose tag<br />`1` = VIP will have only [VIP] before name<br />`0` = disabled
 
+### Trails
+ConVar | Description
+---|---
+`sm_vip_trail` | Chat color for the VIP players<br />`1` = enabled<br />`0` = disabled
+`sm_vip_trail_see` | Chat tag for VIP players<br />`1` = everyone can see the trails<br />`0` = only the owner of the trail can see his own trail
