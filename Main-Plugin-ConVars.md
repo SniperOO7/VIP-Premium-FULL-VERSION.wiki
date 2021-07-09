@@ -199,3 +199,23 @@ ConVar | Description
 `sm_vip_price_heavy_suit` | Price for heavy assault suit<br />`higer than 0` = `X` cost<br />`0` = disabled
 `sm_vip_price_shield` | Price for shield<br />`higer than 0` = `X` cost<br />`0` = disabled
 
+### Regeneration
+ConVar | Description
+---|---
+`sm_vip_regeneration` | Regeneration for VIP players every X sec after VIP get damage<br />`1` = enabled<br />`0` = disabled
+`sm_vip_regenhp` | How many HP will VIP get after X sec<br />`1` = enabled<br />`0` = disabled
+
+### Shop
+ConVar | Description
+---|---
+`sm_vip_shop` | Shop for VIP<br />`1` = enabled<br />`0` = disabled
+`sm_vip_shop_deagle` | Price of Deagle
+`sm_vip_shop_getcredit` | How much credits VIP get for kill
+`sm_vip_shop_gravity` | Price of Gravity
+`sm_vip_shop_hp` | Price of HP
+`sm_vip_shop_maxusage` | Max usages in one round
+`sm_vip_shop_nades` | Price of Nades
+`sm_vip_shop_speed` | Price of Speed
+
+
+
