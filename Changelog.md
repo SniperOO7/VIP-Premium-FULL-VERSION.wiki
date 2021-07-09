@@ -1,5 +1,6 @@
 **7.3 - Armored** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 * Fixed some bugs in particles, main plugin etc..
+* Added option to the particles module to change positions & angles of particles
 * Added store module - allow to owner add prices to the items
 * Added option to customize prefix of plugin, better module "moremodels" (more options to customize models - side, viptype etc.)
 * Better animated tag, added option to create own nametag
