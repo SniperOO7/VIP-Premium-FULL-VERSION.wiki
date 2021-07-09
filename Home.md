@@ -7,12 +7,12 @@
 # Welcome:
 - Welcome to the VIP-Premium-FULL-VERSION wiki!
 - I will post here some tutorials how to edit the plugin and other files in the plugin...
-### What you should except here?:
+### What you should except here?
 - tutorials for editing the plugin, some advice how to make your plugin more effective
-### What is VIP-Premium ?:
+### What is VIP-Premium ?
 - In my opinion VIP Premium is the best vip plugin on the market
 - This plugin is can be really easily setup, configure or add some new things
 - VIP Premium offering huge amount of features that others plugin don't have and that will your player love it
-### Where you can buy it ?:
+### Where you can buy it ?
 - You can contact me on [steam](https://steamcommunity.com/id/Sniper-oo7/) or [discord](Sniperoo7#0258)
 
