@@ -3,7 +3,7 @@
 * [Welcome](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki)
 * [Why I'm selling full version ?](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Full-version)
 * [Changelog](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
-* [Installation]()
+* [Installation](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Installation)
 * [Configuration]()
 * [Commands]()
 * [Permissions]()
