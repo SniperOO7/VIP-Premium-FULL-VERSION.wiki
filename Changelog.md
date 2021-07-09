@@ -1,0 +1,32 @@
+### 7.3 - Armored
+* Fixed some bugs in particles, main plugin etc..
+* Added store module - allow to owner add prices to the items
+* Added option to customize prefix of plugin, better module "moremodels" (more options to customize models - side, viptype etc.)
+* Better animated tag, added option to create own nametag
+* Added new module - reload/plant progress bar for VIP players
+* Added new module - custom nades model for VIP players
+* Added new module - particles for VIP players & added to pet module visible cvar
+* Added new animated nametags, added options to change color for each tags
+* Fixed Playtime VIP module, Pets & Added new module - pets for VIP players & Added new effects to particles effects
+* Added option to edit menus for owners of plugin (like: changing tags, adding more colors to trails, beams etc..)
+* Added option to add something to VIP settings with config
+* Added new module - gadgets for VIP players (like: fast defuse, fast plant, buyzone anywhere, noscope crosshair, hostages more HP ..)
+* Added new module - ball for VIP players
+* Added new module - special items from valve (like: heavyassauiltsuit, sentrygun, bumpmines..)
+* Added new module - restriction for guns, that can use only VIP players
+* Added new module - bullet sparks, bullet trails and nade trails for VIP players
+* New secure system for the plugin
+* Added new module - particles effects when VIP players spawn/death
+* Added new module - free VIP for played time on server 
+* Edited menus, fixed some bugs, added new module for models (VIP players can choose between 12 VIP models)
+* Added backstab protection, hegrenade radius and power for VIP players
+* Added new protection from own grenades (flashbang, fire, grenade) for VIP
+* Added new gun menu, added option to carry/buy more nades for VIP players, optimize the code, fixed bugs
+* Added option (convar) for custom VIP models
+* Re-edited whole plugin, better optimalization, added new mysql features, fixed bugs
+* Added infinity ammo for specific type of gun
+* Better menus, endrealtime in database, some little changes in code
+* Added chat tag for VIP (player can choose tag and cfg you can set tag colors), added some changes in glow and icons
+* Added beam for VIP, better fast reload (you can change which gun have fast reload or all guns can have it), added new commands
+* Added HUD join/disconnect message and some little changes
+* New VIP menu, some little changes
