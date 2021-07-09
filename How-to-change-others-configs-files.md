@@ -1,10 +1,10 @@
 # CHANGING OTHER CONFIG FILES
 
-- I created many tutorials on wiki ,,How to edit configs files" 
-- Warning: don't use example (it's only here for example) !
+- I created many tutorials on wiki like ,,How to add more particles" 
 - Almost every config have similar structure and you don't need to look for the tutorial
 - Just follow the examples that I created and look in config files how they are formated (colors, paths, viptype, coins etc..)
 - Good luck with editing
+- Warning: don't use example (it's only here for example) !
 - [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Change-others-configs-files#INSTRUCTIONS)
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Change-others-configs-files#EXAMPLES)
 
