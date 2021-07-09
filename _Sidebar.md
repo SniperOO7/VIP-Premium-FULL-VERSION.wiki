@@ -24,9 +24,6 @@
    * [Nades models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Nades-Models-ConVars)
    * [Reloadbar](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Reloadbar-ConVars)
 
-### Translations
-
-
 ### Features
 * [List of features](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION#list-of-features)
 
