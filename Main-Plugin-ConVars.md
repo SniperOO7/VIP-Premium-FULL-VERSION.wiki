@@ -1,0 +1,174 @@
+# EDITING THE MAIN PLUGIN CONVARS
+### Main important settings
+ConVar | Description
+---|---
+`sm_owner_of_steamid` | Steamid of the server owner (mean: steamid who bought the plugin)
+`sm_vip_system_bonusvip` | Which versions of VIP's do you want use ? <br />`1` = VIP+ and VIP<br />`0` = only VIP
+`sm_vip_system_trial` | Trial test VIP for players <br />`1` = enabled<br />`0` = disabled
+`sm_vip_system_typeofsystem` | Which one will system use ? <br />`1` = Only MySQL<br />`0` = MySQL and Flags
+
+### Custom Commands Cvars
+ConVar | Description
+---|---
+`sm_custom_command_beam` | Custom commands of the beam menu
+`sm_custom_command_glow` | Custom commands of the glow menu
+`sm_custom_command_gunmenu` | Custom commands of the gun menu
+`sm_custom_command_marker` | Custom commands of the hitmarker menu
+`sm_custom_command_removevip` | Custom commands of the removevip command
+`sm_custom_command_setvip` | Custom commands of the setvip command
+`sm_custom_command_tag` | Custom commands of the tag menu
+`sm_custom_command_testvip` | Custom commands of the testvip command
+`sm_custom_command_trail` | Custom commands of the trail menu
+`sm_custom_command_vip` | Custom commands of the vip main menu
+`sm_custom_command_vipsettings` | Custom commands of the vipsettings menu
+`sm_custom_command_vipsystem` | Custom commands of the admin vip menu
+
+### Infinity ammo
+ConVar | Description
+---|---
+`sm_infinity_ammo_guns` | Infinity ammo for specific type of gun (don't use spacer) [max. 6 guns]
+`sm_infinity_ammo_status` | Infinity ammo for guns <br />`1` = enabled<br />`0` = disabled
+
+### Parachute
+ConVar | Description
+---|---
+`sm_parachute` | Parachute for VIP players <br />`1` = enabled<br />`0` = disabled
+`sm_parachute_fallspeed` | Max fall speed, maximum is `1000.0`
+
+### Reserved slots
+ConVar | Description
+---|---
+`sm_reserved_amout_server_slots` | Amout of server slots
+`sm_reserved_slots` | Number of reserved player slots
+
+### Roll the dice
+ConVar | Description
+---|---
+`sm_rollhp` | How much HP will player get from dice
+`sm_rollmoney` | How much money will player get from dice
+`sm_rollspeed` | How much speed will player get from dice
+`sm_rollthedice` | Do you want use roll the dice ?<br />`1` = enabled<br />`0` = disabled
+`sm_rolltimes` | How many times can VIP roll the dice per round
+
+### Adverts
+ConVar | Description
+---|---
+`sm_vip_adverts` | Every X sec will write message in chat<br />`1` = enabled<br />`0` = disabled
+
+### Backstab protection
+ConVar | Description
+---|---
+`sm_vip_back_stab` | Protection from backstab with knife<br />`1` = enabled<br />`0` = disabled
+
+### Beam
+ConVar | Description
+---|---
+`sm_vip_beam` | Do you want use beam ?<br />`1` = enabled<br />`0` = disabled
+`sm_vip_beam_end_range` | Ending range of the beam
+`sm_vip_beam_life_of_beam` | Life of the beam
+`sm_vip_beam_see` | Who can see the beam ? <br />`1` = all players<br />`0` = only the owner of the beam
+`sm_vip_beam_start_range` | Starting range of the beam
+`sm_vip_beam_width` | Width of the beam
+
+### Bodycolor
+ConVar | Description
+---|---
+`sm_vip_bodycolor` | Do you want use bodycolor ?<br />`1` = enabled<br />`0` = disabled
+
+### Bonuses for the VIP players
+ConVar | Description
+---|---
+`sm_vip_bonus_armor` | Every round VIP player will get bonus armor<br />`1` = enabled<br />`0` = disabled
+`sm_vip_bonus_defusekit` | Every round VIP player will get defusekit<br />`1` = enabled<br />`0` = disabled
+`sm_vip_bonus_doublejump` | Double jump for VIP<br />`1` = enabled<br />`0` = disabled
+`sm_vip_bonus_doublejump_boost` | How much will boost double jump<br />`1` = enabled<br />`0` = disabled
+`sm_vip_bonus_gravity` | Gravity for vip<br />`1` = enabled<br />`0` = disabled
+`sm_vip_bonus_healthshot` | Every round VIP+ player will get healthshot<br />`1` = enabled<br />`0` = disabled
+`sm_vip_bonus_nades` | Every round VIP player will get nades<br />`1` = enabled<br />`0` = disabled
+`sm_vip_bonus_speed` | Speed for vip<br />`1` = enabled<br />`0` = disabled
+
+### Options for the VIP players
+ConVar | Description
+---|---
+`sm_vip_choose_bhop` | Bhop for VIP<br />`1` = enabled<br />`0` = disabled
+`sm_vip_choose_deaglechoose` | VIP can on/off bonus deagle<br />`1` = enabled<br />`0` = disabled
+`sm_vip_choose_grenadeschoose` | VIP can on/off bonus grenades<br />`1` = enabled<br />`0` = disabled
+`sm_vip_choose_grenadespack` | Grenade pack<br />`1` = only ON/OFF premaded nade pack<br />`0` = let player choose grenade pack
+`sm_vip_choose_knifewallhack` | How long will VIP have wallhack after VIP kill someone with knife<br />`1` = enabled<br />`0` = disabled
+`sm_vip_choose_pistolup` | When VIP kill someone, VIP will get new better pistol with 1 bullet<br />`1` = enabled<br />`0` = disabled
+
+### Bonus credits (zephyrus/myjailshop)
+ConVar | Description
+---|---
+`sm_vip_creditsbonus` | How many credits player get, when player get VIP
+`sm_vip_creditsshop` | Credits bonus for which shop ?<br />`2` = zephyrus<br />`1` = myjailshop<br />`0` = disabled
+
+### NoFall Damage
+ConVar | Description
+---|---
+`sm_vip_falldamage` | No Fall damage for vip<br />`1` = enabled<br />`0` = disabled
+
+### Fast reload
+ConVar | Description
+---|---
+`sm_vip_fastreload` | Option for fast reload<br />`2` = all guns<br />`1` = only defined guns<br />`0` = disabled
+`sm_vip_fastreload_type` | Fast reload for defined gun
+
+### Glow
+ConVar | Description
+---|---
+`sm_vip_glow` | VIP can choose color of glow<br />`1` = enabled<br />`0` = disabled
+`sm_vip_glow_see` | Who can see VIP glow ?<br />`1` = only team<br />`0` = everyone
+
+### Gun Menu
+ConVar | Description
+---|---
+`sm_vip_guns_halftime` | If you want reset gun menu and respawn on halftime<br />`1` = enabled<br />`0` = disabled
+`sm_vip_guns_menu` | Gun menu for VIP<br />`1` = enabled<br />`0` = disabled
+`sm_vip_guns_rounds` | How long gun menu will not work (number have to be one number higher like: 3 + 1 = 3 rounds)
+`sm_vip_guns_timer` | How long gun menu will work from round start<br />`higer than 1` = time in sec<br />`1` = only buyzone<br />`0` = disabled
+`sm_vip_guns_used_gunmenu` | How many times, can VIP use gun menu<br />`higer than 0` = `X` times<br />`0` = infinity times
+
+### Health bonuses
+ConVar | Description
+---|---
+`sm_vip_health_bonus` | Bonus HP for kill<br />`higer than 0` = `X` HP<br />`0` = disabled
+`sm_vip_health_maximum_hp` | Maximum HP, what VIP can have<br />`higer than 0` = `X` HP<br />`0` = infinity
+`sm_vip_health_spawn` | Starting HP on round start<br />`higer than 0` = `X` HP<br />`0` = disabled
+`sm_vip_healthhs_bonus` | Bonus HP for headshot kill<br />`higer than 0` = `X` HP<br />`0` = disabled
+
+### Hit Effect
+ConVar | Description
+---|---
+`sm_vip_hit_popeffect` | Hit marker effect<br />`1` = enabled<br />`0` = disabled
+
+### VIP Icon
+ConVar | Description
+---|---
+`sm_vip_icon` | If you want VIP icon above head ?<br />`1` = enabled<br />`0` = disabled
+`sm_vip_icon_see` | Who can see the icon ?<br />`1` = only team<br />`0` = everyone
+
+### Join/Disconnect message
+ConVar | Description
+---|---
+`sm_vip_join_and_disconnect_message` | Join and disconnect message for VIP players<br />`1` = enabled<br />`0` = disabled
+`sm_vip_join_and_disconnect_type_of_message` | Which type you want use ?<br />`2` = chat and hud message<br />`1` = only chat message<br />`0` = only hud message
+
+### Menu sound effects
+ConVar | Description
+---|---
+`sm_vip_menusounds` | If you want menu/commands sounds effect ?<br />`1` = enabled<br />`0` = disabled
+
+### VIP models (if you using More models module, turn this off!)
+ConVar | Description
+---|---
+`sm_vip_model` | VIP model<br />`1` = enabled<br />`0` = disabled
+`sm_vip_model_ct` | VIP model for vip players (CT side)
+`sm_vip_model_t` | VIP model for vip players (T side)
+
+### Money for VIP
+ConVar | Description
+---|---
+`sm_vip_money_hitmoney` | Bonus money for VIP for hit player<br />`1` = enabled<br />`0` = disabled
+`sm_vip_money_killmoney` | Money for VIP for killing players<br />`1` = enabled<br />`0` = disabled
+`sm_vip_money_roundextra_money` | How much money will VIP get on every round start ?<br />`higer than 0` = `X` money<br />`0` = disabled
