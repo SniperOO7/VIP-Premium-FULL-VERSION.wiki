@@ -9,21 +9,10 @@
 - I will post here some tutorials how to edit the plugin and other files in the plugin...
 ### What you should except here:
 - tutorials for editing the plugin, some advice how to make your plugin more effective
+### What is VIP-Premium ?:
+- In my opinion VIP Premium is the best vip plugin on the market
+- This plugin is can be really easily setup, configure or add some new things
+- VIP Premium offering huge amount of features that others plugin don't have and that will your player love it
+### Where you can buy it ?:
+- You can contact me on [steam](https://steamcommunity.com/id/Sniper-oo7/) or [discord](Sniperoo7#0258)
 
-# Tutorials:
-### Editing config files:
-- [How to add pet](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets)
-- [How to add particles](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles)
-- [How to add more models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-player-models)
-- [How to add more nade models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-nade-models)
-- [How to add new line to vip settings](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-new-line-to-vip-settings)
-- [How to add new tags](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-tags)
-- [How to change or add lines in the menu about VIP](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-change-or-add-lines-in-the-menu-about-VIP)
-- [How to change others configs files](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-change-others-configs-files)
-### Editing cfg files:
-- [How to edit cfg files](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-edit-cfg-files)
-### Editing translations files:
-- [How to edit translations files](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-edit-translations-files)
-### Others:
-- [How to make automatic VIP](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-make-VIP-automatic)
-- [How to add files to automatic download](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-files-to-automatic-download)
