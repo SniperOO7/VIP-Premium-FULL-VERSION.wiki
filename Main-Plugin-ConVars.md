@@ -172,3 +172,30 @@ ConVar | Description
 `sm_vip_money_hitmoney` | Bonus money for VIP for hit player<br />`1` = enabled<br />`0` = disabled
 `sm_vip_money_killmoney` | Money for VIP for killing players<br />`1` = enabled<br />`0` = disabled
 `sm_vip_money_roundextra_money` | How much money will VIP get on every round start ?<br />`higer than 0` = `X` money<br />`0` = disabled
+
+### More grenades
+ConVar | Description
+---|---
+`sm_vip_nades_flash_amout` | Amout of flash grenades that can VIP carry/buy<br />`higer than 0` = `X` nades<br />`0` = disabled
+`sm_vip_nades_grenades_amout` | Amout of other grenades that can player carry/buy<br />`higer than 0` = `X` nades<br />`0` = disabled
+`sm_vip_nades_he_amout` | Amout of he grenades that can VIP carry/buy<br />`higer than 0` = `X` nades<br />`0` = disabled
+
+### He grenade power and radius
+ConVar | Description
+---|---
+`sm_vip_nades_he_power` | Power of hegrenade<br />`higer than 0` = `X` power<br />`0` = disabled
+`sm_vip_nades_he_radius` | Radius of hegrenade<br />`higer than 0` = `X` radius<br />`0` = disabled
+
+### Nades protection
+ConVar | Description
+---|---
+`sm_vip_nades_own_flash` | Protection from flashing him self with own flashbang<br />`1` = enabled<br />`0` = disabled
+`sm_vip_nades_own_nade` | Protection from damage of his own nades<br />`1` = enabled<br />`0` = disabled
+
+### Prices for items
+ConVar | Description
+---|---
+`sm_vip_price_healthshot` | Price for healthshot<br />`higer than 0` = `X` cost<br />`0` = disabled
+`sm_vip_price_heavy_suit` | Price for heavy assault suit<br />`higer than 0` = `X` cost<br />`0` = disabled
+`sm_vip_price_shield` | Price for shield<br />`higer than 0` = `X` cost<br />`0` = disabled
+
