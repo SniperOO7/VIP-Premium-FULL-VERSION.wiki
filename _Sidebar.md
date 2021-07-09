@@ -38,3 +38,4 @@
 * [How to change others configs files](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-change-others-configs-files)
 * [How to edit cfg files](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-edit-cfg-files)
 * [How to make automatic VIP](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-make-VIP-automatic)
+* [How to add files to automatic download](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-files-to-automatic-download)
