@@ -7,7 +7,7 @@
 # Welcome:
 - Welcome to the VIP-Premium-FULL-VERSION wiki!
 - I will post here some tutorials how to edit the plugin and other files in the plugin...
-### What you should except here:
+### What you should except here?:
 - tutorials for editing the plugin, some advice how to make your plugin more effective
 ### What is VIP-Premium ?:
 - In my opinion VIP Premium is the best vip plugin on the market
