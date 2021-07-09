@@ -234,5 +234,10 @@ ConVar | Description
 `sm_vip_spawnuses_plus` | How many times VIP+ can use respawn on map<br />`higer than 0` = enabled and `X` times can use it<br />`0` = disabled, can't use it
 `sm_vip_spawnwork` | From what round should respawn work<br />`higer than 0` = `X` round<br />`0` = disabled
 
-
+### Scoreboard tags and chat tags
+ConVar | Description
+---|---
+`sm_vip_tag_chattag_color` | Chat color for the VIP players
+`sm_vip_tag_chattags` | Chat tag for VIP players<br />`1` = enabled<br />`0` = disabled
+`sm_vip_tag_scoreboardtags` | Tags using<br />`2` = VIP can choose tag<br />`1` = VIP will have only [VIP] before name<br />`0` = disabled
 
