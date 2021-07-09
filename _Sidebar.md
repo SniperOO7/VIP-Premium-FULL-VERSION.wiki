@@ -7,4 +7,6 @@
 * Configuration
 * Commands
 * Permissions
+### Features
+
 ### Tutorials
