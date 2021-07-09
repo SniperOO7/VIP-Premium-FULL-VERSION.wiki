@@ -8,7 +8,7 @@
 * [Commands](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Commands)
 * [Permissions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Permissions)
 ### ConVars
-* [Main plugin](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki)
+* [Main plugin](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Main-Plugin-ConVars)
 * Modules
    * [Pets](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Pets-ConVars)
    * [Particles](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Particles-ConVars)
