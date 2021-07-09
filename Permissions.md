@@ -6,3 +6,8 @@
              `in the module (Playtime VIP) you can select which level of VIP player will get`
 * **VIP -** `is normal VIP`
 * **VIP+ -** `is better VIP with more benefits`
+# FLAGS AND DATABASES
+VIP | Flags | Database
+--- | --- | ---
+VIP | ADMFLAG_RESERVATION | 1
+VIP+ | ADMFLAG_CUSTOM1 | 2
