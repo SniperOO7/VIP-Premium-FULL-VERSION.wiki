@@ -3,7 +3,6 @@ ConVar | Description
 ---|---
 `sm_gadgets_buyzone` | Buyzone anywhere on map for VIP players<br />`1` = enabled<br />`0` = disabled
 `sm_gadgets_fastdefuse` | Fast defuse for VIP player<br />`1` = enabled<br />`0` = disabled
-
 `sm_gadgets_fastduck` | Fast duck for VIP players<br />`1` = enabled<br />`0` = disabled
 `sm_gadgets_fastplant` | Fast plant for VIP player<br />`1` = enabled<br />`0` = disabled
 `sm_gadgets_fastswitch` | Fast switch weapons for VIP player<br />`1` = enabled<br />`0` = disabled
