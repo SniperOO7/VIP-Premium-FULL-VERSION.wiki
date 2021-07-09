@@ -217,5 +217,22 @@ ConVar | Description
 `sm_vip_shop_nades` | Price of Nades
 `sm_vip_shop_speed` | Price of Speed
 
+### Sound menu
+ConVar | Description
+---|---
+`sm_vip_sound` | Sounds for VIP<br />`higer than 0` = enabled and `X` sec cooldown for using<br />`0` = disabled
+`sm_vip_sound_volume` | Volume of sounds
+
+### Respawn (if you want disable the respawn feature, use `"sm_vip_spawnuses" "0"`)
+ConVar | Description
+---|---
+`sm_vip_spawn_function` | Spawn function<br />`1` = every round can use the respawn<br />`0` = only X times in the map can use the respawn (depends on `sm_vip_spawnuses` & `sm_vip_spawnuses_plus`)
+`sm_vip_spawnbodycolor` | Bodycolor respawn<br />`1` = enabled<br />`0` = disabled
+`sm_vip_spawnprotection` | Spawn protection in sec<br />`higer than 0` = `X` sec<br />`0` = disabled
+`sm_vip_spawnsound` | Respawn sound<br />`1` = enabled<br />`0` = disabled
+`sm_vip_spawnuses` | How many times VIP can use respawn on map<br />`higer than 0` = enabled and `X` times can use it<br />`0` = disabled, can't use it
+`sm_vip_spawnuses_plus` | How many times VIP+ can use respawn on map<br />`higer than 0` = enabled and `X` times can use it<br />`0` = disabled, can't use it
+`sm_vip_spawnwork` | From what round should respawn work<br />`higer than 0` = `X` round<br />`0` = disabled
+
 
 
