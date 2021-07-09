@@ -23,6 +23,7 @@
    * [Gadgets](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Gadgets-ConVars)
    * [Nades models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Nades-Models-ConVars)
    * [Reloadbar](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Reloadbar-ConVars)
+   * [Cosmetic Effects](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Cosmetic-Effects-ConVars)
 
 ### Features
 * [List of features](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION#list-of-features)
