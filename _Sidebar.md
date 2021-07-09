@@ -5,7 +5,7 @@
 * [Changelog](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 * [Installation](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Installation)
 * [Configuration]()
-* [Commands]()
+* [Commands](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Commands)
 * [Permissions]()
 ### Features
 
