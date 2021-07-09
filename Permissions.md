@@ -3,6 +3,6 @@
 * If you using only one level (VIP), player will automaticly get (VIP and VIP+)
 * Most of the plugins have option to select which VIP level can use the benefit (you can't do that in main plugin)
 * **TestVIP -** `in the main plugin, player get VIP and VIP+ on the one map`<br />
-             `in the module you can select which level player will get`
+             `in the module you can select which level of VIP player will get`
 * **VIP -** `is normal VIP`
 * **VIP+ -** `is better VIP with more benefits`
