@@ -10,7 +10,7 @@
 ### ConVars
 * [Main plugin](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki)
 * Modules
-   * [Pets](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/Pet-ConVars)
+   * [Pets](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/Pets-ConVars)
    * [Particles](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/Particles-ConVars)
    * [Store](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/Store-ConVars)
    * [More models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/More-models-ConVars)
