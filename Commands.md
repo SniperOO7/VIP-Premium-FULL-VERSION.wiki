@@ -55,6 +55,23 @@
 **Description: `Command for get expiration date of VIP.`**<br />
 **Permissions: `none.`**<br />
 
+# Admin commands
+### /setvip
+**Description: `Set vip to the player`**<br />
+**Permissions: `ADMFLAG_ROOT.`**<br />
+
+### /removevip
+**Description: `Remove player's vip`**<br />
+**Permissions: `ADMFLAG_ROOT.`**<br />
+
+### /vipsystem
+**Description: `Admin VIP menu`**<br />
+**Permissions: `ADMFLAG_ROOT.`**<br />
+
+### /henumber
+**Description: `Getting default and new he power`**<br />
+**Permissions: `ADMFLAG_BAN.`**<br />
+
 # Modules
 ### /freevip (aliases: /vipfree, /trialvip)
 **Description: `Menu with free vip information`**<br />
