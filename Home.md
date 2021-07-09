@@ -14,5 +14,5 @@
 - This plugin is can be really easily setup, configure or add some new things
 - VIP Premium offering huge amount of features that others plugin don't have and that will your player love it
 ### Where you can buy it ?
-- You can contact me on [steam](https://steamcommunity.com/id/Sniper-oo7/) or [discord](Sniperoo7#0258)
+- You can contact me on [steam](https://steamcommunity.com/id/Sniper-oo7/) or Sniperoo7#0258
 
