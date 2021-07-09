@@ -28,7 +28,7 @@
 
 
 ### Features
-* [List of features]https://github.com/SniperOO7/VIP-Premium-FULL-VERSION#list-of-features
+* [List of features](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION#list-of-features)
 
 ### Tutorials
 * [How to add pet](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets)
