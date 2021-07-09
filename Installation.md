@@ -1,3 +1,3 @@
-1. Buy a full version of VIP Premium [contact me](https://steamcommunity.com/id/Sniper-oo7/)
+1. Buy a full version of VIP Premium ([contact me](https://steamcommunity.com/id/Sniper-oo7/))
 2. Download all files and put it to your server
 3. Follow the instructions that are writen in the readme.md file or check the video (also in readme.md)
