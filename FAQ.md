@@ -18,6 +18,11 @@
         1. Upload missing files
         2. Check gitlab for new updates of files and update the files in your server
         3. Reupload the files again
+* **Server is not supported**
+    * If you find this error: `[SM] Exception reported: Error: Your server is not supported!`
+    * You can't fix it by your self, so follow the instruction in solution
+    * Solution:
+        1. You have to contact me on the steam or discord and I will help you
 ### Why files not downloading ?
 * **Not working fastdownload or not synchronized fastdownload**
     * When you uploading new materials/models etc.. you have to always after that synchronize your fast download with new files
