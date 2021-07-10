@@ -9,8 +9,10 @@
         3. Contact your provider to help you
 * Missing file or plugin
     * Sometimes you can forget to upload some important file like (translation, smx, config etc..)
-    * When you forget to upload config file, you can expect this error `[SM] Exception reported: Invalid key value handle 0 (error 4)`
-    * When translation file missing you can expect this `[SM] Exception reported: Language phrase "prefix" not found (arg 5)`
+    * When you forget to upload config file, you can expect this error: 
+    * `[SM] Exception reported: Invalid key value handle 0 (error 4)`
+    * When translation file missing you can expect this:
+    * `[SM] Exception reported: Language phrase "prefix" not found (arg 5)`
     * When smx file missing you can find it by typing in console command `sm plugins list`, where you can find errors about plugins
     * Solution:
         1. Upload missing files
