@@ -3,6 +3,7 @@
 - I will now show you example how to add player model to your models menu.
 - You have to find file "sourcemod/configs/vip_premium/modules/moremodels_modules.cfg"
 - You have to always write in column "Model ID" id of the model and it have to be greater than previous number
+- Don't forget that these models are not inclued in CS:GO, so you have to put them to the [automatic download](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-files-to-automatic-download)
 - [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-player-models#INSTRUCTIONS)
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-player-models#EXAMPLE)
 
