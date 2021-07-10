@@ -7,6 +7,8 @@
 * [Configuration](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Configuration)
 * [Commands](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Commands)
 * [Permissions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Permissions)
+* [FAQ](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/FAQ)
+
 ### ConVars
 * [Main plugin](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Main-Plugin-ConVars)
 * Modules
