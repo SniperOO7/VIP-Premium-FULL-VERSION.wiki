@@ -12,3 +12,7 @@
     * When you forget to upload config file, you can expect this error `[SM] Exception reported: Invalid key value handle 0 (error 4)`
     * When translation file missing you can expect this ``
     * When smx file missing you can find it by typing in console command `sm plugins list`, where you can find errors about plugins
+    * Solution:
+        1. Upload missing file
+        2. Check gitlab for new updates of files and update the files in your server
+        3. Reupload the files again
