@@ -4,7 +4,7 @@
 - You will need: payment system that will allow you execute command on your server AND steamid of user
 - In my example you can see that customer have to pay 99 Czech Crounds to get VIP on 30 days (it will be automaticly executed)
 - Command that will be executed is: "sm_setvip"
-- Or we can use PHP code to be executed after someone buy VIP, but don't forget you need payment gateway that allow you to get feedback
+- Or we can use PHP code to be executed after someone buy VIP, but don't forget you need payment gateway that allow you to get feedback with customer STEAMID 
 - [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#INSTRUCTIONS)
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#EXAMPLE)
 - [Result](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#RESULT)
