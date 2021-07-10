@@ -10,9 +10,12 @@
 * Missing file or plugin
     * Sometimes you can forget to upload some important file like (translation, smx, config etc..)
     * When you forget to upload config file, you can expect this error `[SM] Exception reported: Invalid key value handle 0 (error 4)`
-    * When translation file missing you can expect this ``
+    * When translation file missing you can expect this `[SM] Exception reported: Language phrase "prefix" not found (arg 5)`
     * When smx file missing you can find it by typing in console command `sm plugins list`, where you can find errors about plugins
     * Solution:
-        1. Upload missing file
+        1. Upload missing files
         2. Check gitlab for new updates of files and update the files in your server
         3. Reupload the files again
+### Why files not downloading ?
+* Not working fastdownload or not synchronized fastdownload
+    * When you uploading new materials/models etc.. you have to always after that synchronize your fast download with new files
