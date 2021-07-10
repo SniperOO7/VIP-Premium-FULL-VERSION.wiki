@@ -27,5 +27,5 @@
 * **Forgot to upload files**
     * When you uploading whole package of plugin, you need to always check if all files was uploaded (don't forget about `Particles_Files` & `Pets_Files`)
     * Solution:
-        1. Synchronize your fast download
-        2. Check your fast download if the new files was uploaded
+        1. Check the console about the files that are not able to download and upload them again to your server
+        2. Check the gitlab about new files and upload it to your server
