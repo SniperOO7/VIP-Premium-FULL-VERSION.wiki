@@ -3,6 +3,7 @@
 - I will now show you example how to add new pet to your pet menus.
 - You have to find file "sourcemod/configs/vip_premium/modules/pets_modules.cfg"
 - You have to always write in column "Pet id" id of the pet and it have to be greater than previous number
+- Don't forget that these models are not inclued in CS:GO, so you have to put them to the [automatic download](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-files-to-automatic-download)
 - [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets#INSTRUCTIONS)
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets#EXAMPLE)
 - [Result](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets#RESULT)
