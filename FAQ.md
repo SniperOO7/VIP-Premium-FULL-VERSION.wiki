@@ -1,13 +1,13 @@
 # Frequently asked questions
 ### Why is plugin not working ?
-* Wrong database connection or not working database
+* **Wrong database connection or not working database**
     * In error log search for this error: `[SM] Exception reported: Invalid database Handle 0 (error: 4)`
     * You can be 100% sure that you have something wrong with your database or you with your connection to your database
     * Solution:
         1. Check database.cfg if you have right connection
         2. Check your MySQL database, because maybe is problem with whole database 
         3. Contact your provider to help you
-* Missing file or plugin
+* **Missing file or plugin**
     * Sometimes you can forget to upload some important file like (translation, smx, config etc..)
     * When you forget to upload config file, you can expect this error: 
     * `[SM] Exception reported: Invalid key value handle 0 (error 4)`
@@ -19,5 +19,13 @@
         2. Check gitlab for new updates of files and update the files in your server
         3. Reupload the files again
 ### Why files not downloading ?
-* Not working fastdownload or not synchronized fastdownload
+* **Not working fastdownload or not synchronized fastdownload**
     * When you uploading new materials/models etc.. you have to always after that synchronize your fast download with new files
+    * Solution:
+        1. Synchronize your fast download
+        2. Check your fast download if the new files was uploaded
+* **Forgot to upload files**
+    * When you uploading whole package of plugin, you need to always check if all files was uploaded (don't forget about `Particles_Files` & `Pets_Files`)
+    * Solution:
+        1. Synchronize your fast download
+        2. Check your fast download if the new files was uploaded
