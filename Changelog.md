@@ -1,5 +1,8 @@
-**7.3 - Armored** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
-* Added colored smoke module and autoretry module
+**`7.3 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Module Backpacks (`1.0`)
+     * Added backpack module
+* Module Colored Smoke and Module Autoretry (`1.0`)
+     * Added colored smoke module and autoretry module
 * Fixed some bugs in particles, main plugin etc..
 * Added option to the particles module to change positions & angles of particles
 * Added store module - allow to owner add prices to the items
