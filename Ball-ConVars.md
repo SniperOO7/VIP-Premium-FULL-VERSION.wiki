@@ -1,4 +1,6 @@
 # EDITING THE BALL CONVARS
+- **Tutorial how to edit these files: [CLICK HERE](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-edit-cfg-files)**
+
 ConVar | Description
 ---|---
 `sm_ball_amout` | Amout of balls, that can be spawned
