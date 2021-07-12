@@ -1,4 +1,6 @@
 # EDITING THE NADES MODELS CONVARS
+- **Tutorial how to edit these files: [CLICK HERE](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-edit-cfg-files)**
+
 ConVar | Description
 ---|---
 `sm_custom_decoy` | Custom model of decoy<br />`1` = enabled<br />`0` = disabled
