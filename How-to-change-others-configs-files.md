@@ -42,4 +42,4 @@
 }
 ```
 
-![img](https://i.imgur.com/KYJGNlH.gif)
+![img](https://imgur.com/kXG8dIP.gif)
