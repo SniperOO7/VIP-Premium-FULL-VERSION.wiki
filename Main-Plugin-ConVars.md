@@ -1,4 +1,5 @@
 # EDITING THE MAIN PLUGIN CONVARS
+- Tutorial on convars ![click here](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-edit-cfg-files)
 ### Main important settings
 ConVar | Description
 ---|---
