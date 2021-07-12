@@ -1,4 +1,6 @@
 # EDITING THE SPECIAL ITEMS CONVARS
+- **Tutorial how to edit these files: [CLICK HERE](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-edit-cfg-files)**
+
 ConVar | Description
 ---|---
 `sm_csgo_breach_charge` | VIP player will get every spawn CS:GO breachcharge<br />`1` = enabled<br />`0` = disabled
