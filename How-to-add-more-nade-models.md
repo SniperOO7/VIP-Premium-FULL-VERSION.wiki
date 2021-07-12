@@ -4,6 +4,7 @@
 - You have to find file "sourcemod/configs/vip_premium/modules/nadesmodels_modules.cfg"
 - Fist column ("He_List") in example mean type of grenade (in our example is the he grenade)
 - Second column ("Bravo Crate") is name of the grenade, that will be shown in the menu (don't use the same names)
+- If you don't know how to edit configs, check this: [How to edit configs](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-change-others-configs-files)
 - [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-nade-models#INSTRUCTIONS)
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-nade-models#EXAMPLE)
 - [Result](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-nade-models#RESULT)
