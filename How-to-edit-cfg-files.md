@@ -44,3 +44,5 @@ sm_ball_typeofvip "1"
 // Default: "1"
 sm_infinity_ammo_status "1"
 ```
+
+![Tut](https://i.imgur.com/kpjn5dY.gif)
