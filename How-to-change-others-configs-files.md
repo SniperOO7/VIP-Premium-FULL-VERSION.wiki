@@ -41,5 +41,5 @@
 	"viptype" 	"1" //TYPE OF VIP (0 = PLAYER, VIP = 1, VIP+ = 2)
 }
 ```
-
+# EXAMPLES OF HOW TO EDIT CONFIGS
 ![img](https://imgur.com/kXG8dIP.gif)
