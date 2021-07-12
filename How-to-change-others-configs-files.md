@@ -1,6 +1,6 @@
 # CHANGING OTHER CONFIG FILES
 
-- I created many tutorials on wiki like ,,How to add more particles" 
+- I created many tutorials on wiki like ,,How to add more XXX" 
 - Almost every config have similar structure and you don't need to look for the tutorial
 - Just follow the examples that I created and look in config files how they are formated (colors, paths, viptype, coins etc..)
 - Good luck with editing
