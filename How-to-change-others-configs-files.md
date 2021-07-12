@@ -41,3 +41,5 @@
 	"viptype" 	"1" //TYPE OF VIP (0 = PLAYER, VIP = 1, VIP+ = 2)
 }
 ```
+
+![img](https://i.imgur.com/KYJGNlH.gif)
