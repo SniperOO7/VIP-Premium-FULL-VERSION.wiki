@@ -5,6 +5,7 @@
 - You have to find column with name "Tag_Menus"
 - Now you can create your own tag, second column is "ID" (use greated number then previous)
 - You can find all colors here ([Click here](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Colors-list))
+- If you don't know how to edit configs, check this: [How to edit configs](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-change-others-configs-files)
 - [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-tags#INSTRUCTIONS)
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-tags#EXAMPLE)
 - [Result](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-tags#RESULT)
