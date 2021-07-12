@@ -42,4 +42,4 @@
 }
 ```
 # EXAMPLES OF HOW TO EDIT CONFIGS
-![img](https://imgur.com/kXG8dIP.gif)
+![img](https://imgur.com/kXG8dIP.gif) ![img](https://i.imgur.com/YkRaMKy.gif)
