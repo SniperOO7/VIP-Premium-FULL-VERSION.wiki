@@ -1,4 +1,6 @@
 # EDITING THE GADGETS CONVARS
+- **Tutorial how to edit these files: [CLICK HERE](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-edit-cfg-files)**
+
 ConVar | Description
 ---|---
 `sm_gadgets_buyzone` | Buyzone anywhere on map for VIP players<br />`1` = enabled<br />`0` = disabled
