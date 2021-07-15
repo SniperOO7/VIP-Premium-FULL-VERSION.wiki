@@ -14,6 +14,8 @@
 ### What is VIP-Premium (Full version) ?
 - In my opinion VIP Premium is one of the best vip plugin on the market
 - This plugin is can be really easily setup, configure or add some new things
+- Plugin is builded on security and trusted customers, so don't expect here your developer freedom (mean creating your own modules or editing code)
+    - I mean I'm 100% sure you are here to get plugin that you can put in your server and let it do his job and this is what VIP Premium offers
 - VIP Premium offering huge amount of features that others plugin don't have and that will your player love it
 ### Where you can buy it ?
 - You can contact me on [STEAM](https://steamcommunity.com/id/Sniper-oo7/) or on DISCORD `Sniperoo7#0258`
