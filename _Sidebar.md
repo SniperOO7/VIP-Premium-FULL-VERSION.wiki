@@ -33,14 +33,16 @@
 * [List of features](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION#list-of-features)
 
 ### Tutorials
-* [How to add pet](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets)
-* [How to add particles](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles)
-* [How to add more models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-player-models)
-* [How to add more nade models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-nade-models)
-* [How to add new line to vip settings](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-new-line-to-vip-settings)
-* [How to add new tags](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-tags)
-* [How to change or add lines in the menu about VIP](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-change-or-add-lines-in-the-menu-about-VIP)
-* [How to change others configs files](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-change-others-configs-files)
-* [How to edit cfg files](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-edit-cfg-files)
-* [How to make automatic VIP](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-make-VIP-automatic)
-* [How to add files to automatic download](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-files-to-automatic-download)
+* Configs
+    * [How to add pet](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets)
+    * [How to add particles](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles)
+    * [How to add more models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-player-models)
+    * [How to add more nade models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-nade-models)
+    * [How to add new line to vip settings](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-new-line-to-vip-settings)
+    * [How to add new tags](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-tags)
+    * [How to change or add lines in the menu about VIP](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-change-or-add-lines-in-the-menu-about-VIP)
+    * [How to change others configs files](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-change-others-configs-files)
+    * [How to edit cfg files](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-edit-cfg-files)
+* Others
+    * [How to make automatic VIP](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-make-VIP-automatic)
+    * [How to add files to automatic download](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-files-to-automatic-download)
