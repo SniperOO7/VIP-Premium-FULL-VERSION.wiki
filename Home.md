@@ -12,7 +12,7 @@
 ### What you should except here?
 - tutorials for editing the plugin, some advice how to make your plugin more effective
 ### What is VIP-Premium (Full version) ?
-- In my opinion VIP Premium is the best vip plugin on the market
+- In my opinion VIP Premium is one of the best vip plugin on the market
 - This plugin is can be really easily setup, configure or add some new things
 - VIP Premium offering huge amount of features that others plugin don't have and that will your player love it
 ### Where you can buy it ?
