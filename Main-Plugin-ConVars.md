@@ -54,7 +54,10 @@ ConVar | Description
 ### Adverts
 ConVar | Description
 ---|---
-`sm_vip_adverts` | Every X sec will write message in chat<br />`1` = enabled<br />`0` = disabled
+`sm_vip_adverts` | Every X sec will write message in chat<br />`X sec` = enabled<br />`0` = disabled
+`sm_vip_adverts_type` | Selecting adverts<br />`1` = random adverts<br />`0` = from lower number to greatest
+`sm_vip_adverts_who` | Who will get adverts<br />`1` = only players without VIP<br />`0` = everybody will get adverts
+`sm_vip_adverts_endroundtext` | Text in end round advert
 
 ### Backstab protection
 ConVar | Description
