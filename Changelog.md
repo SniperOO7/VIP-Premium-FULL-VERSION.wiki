@@ -1,3 +1,7 @@
+**`7.4 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Added new adverts system
+* Added new options to add more icon above head (with menu and config)
+
 **`7.3 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 * Module Backpacks (`1.0`)
      * Added backpack module
