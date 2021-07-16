@@ -29,6 +29,7 @@
    * [Smoke Colors](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Smokecolors-ConVars)
    * [Backpack](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Backpack-ConVars)
    * [Case opening](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Caseopening-ConVars)
+   * [Music kits](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Musickits-ConVars)
 
 ### Features
 * [List of features](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION#list-of-features)
