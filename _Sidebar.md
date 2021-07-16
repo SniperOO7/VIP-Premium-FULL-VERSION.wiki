@@ -28,6 +28,7 @@
    * [Cosmetic Effects](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Cosmetic-Effects-ConVars)
    * [Smoke Colors](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Smokecolors-ConVars)
    * [Backpack](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Backpack-ConVars)
+   * [Case opening](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Caseopening-ConVars)
 
 ### Features
 * [List of features](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION#list-of-features)
