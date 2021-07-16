@@ -1,5 +1,6 @@
 **`7.4 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
-* Added new modules Case opening `1.0` and Music kits `1.0`
+* Fixed bug in Case opening `1.2`
+* Added new modules Case opening `1.1` and Music kits `1.0`
 * Updated ball module to version `1.2`
 * Added new adverts system
 * Added new options to add more icon above head (with menu and config)
