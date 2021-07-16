@@ -4,6 +4,7 @@
 - You have to find file "sourcemod/configs/vip_premium/modules/csgocrates_modules.cfg"
 - Fist column called (`"Crate_List"`) include crate list, mean all crates that will be in menu
 - Second column called (`"Crate_Items"`) include crate items list, mean all items that will be used in crates
+- In example you can see I added new case named `"Chroma2 crate"`
 - If you don't know how to edit configs, check this: [How to edit configs](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-change-others-configs-files)
 - [Instructions](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-nade-models#INSTRUCTIONS)
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-nade-models#EXAMPLE)
