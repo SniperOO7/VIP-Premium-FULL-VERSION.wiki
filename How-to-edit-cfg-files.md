@@ -10,20 +10,25 @@
 
 # INSTRUCTIONS
 **Cfg files:**
- - [VIP-Premium_MainConfig.cfg](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Main-Plugin-ConVars)
- - [VIP-Premium_Module_Ball.cfg](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Ball-ConVars)
- - [VIP-Premium_Module_CosmeticEffects.cfg](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Cosmetic-Effects-ConVars)
- - [VIP-Premium_Module_Effects.cfg](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Effects-ConVars)
- - [VIP-Premium_Module_Gadgets.cfg](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Gadgets-ConVars)
- - [VIP-Premium_Module_MoreModels.cfg](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/More-models-ConVars)
- - [VIP-Premium_Module_Nadesmodels.cfg](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Nades-Models-ConVars)
- - [VIP-Premium_Module_Particles.cfg](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Particles-ConVars)
- - [VIP-Premium_Module_Pets.cfg](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Pets-ConVars)
- - [VIP-Premium_Module_Playtime_VIP.cfg](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Playtime-VIP-ConVars)
- - [VIP-Premium_Module_ReloadBar.cfg](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Reloadbar-ConVars)
- - [VIP-Premium_Module_Restriction.cfg](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Restriction-ConVars)
- - [VIP-Premium_Module_SpecialItems.cfg](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Special-Items-ConVars)
- - [VIP-Premium_Module_Store.cfg](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Store-ConVars)
+* [Main plugin](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Main-Plugin-ConVars)
+* Modules
+   * [Pets](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Pets-ConVars)
+   * [Particles](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Particles-ConVars)
+   * [Store](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Store-ConVars)
+   * [More models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/More-models-ConVars)
+   * [Restriction](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Restriction-ConVars)
+   * [Special items](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Special-Items-ConVars)
+   * [Ball](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Ball-ConVars)
+   * [Playtime VIP](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Playtime-VIP-ConVars)
+   * [Skybox](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki)
+   * [Effects](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Effects-ConVars)
+   * [Gadgets](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Gadgets-ConVars)
+   * [Nades models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Nades-Models-ConVars)
+   * [Reloadbar](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Reloadbar-ConVars)
+   * [Cosmetic Effects](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Cosmetic-Effects-ConVars)
+   * [Smoke Colors](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Smokecolors-ConVars)
+   * [Backpack](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Backpack-ConVars)
+   * [Case opening](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Caseopening-ConVars)
 
 ***
 
