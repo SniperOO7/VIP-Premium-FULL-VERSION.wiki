@@ -1,5 +1,5 @@
 ```
-("1", Default); //FIRST IS ID, SECOND IS NAME OF THE ALBUM
+("1", Default); //FIRST IS `ID`, SECOND IS `NAME OF THE ALBUM`
 ("3", Assault);
 ("4", Sharpened);
 ("5", Insurgency);
