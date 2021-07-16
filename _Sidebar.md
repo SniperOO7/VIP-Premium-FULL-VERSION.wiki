@@ -52,5 +52,5 @@
 
 ### Usefull things
 * [List with music kits](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Music-Kits-ID's)
-* [List with colors](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Music-Kits-ID's)
-* [List with colors](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Music-Kits-ID's)
+* [List with colors](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Colors-list)
+* [List with particles](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Particles-list)
