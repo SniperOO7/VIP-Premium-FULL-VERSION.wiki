@@ -22,6 +22,8 @@
 - "item" - item that will be used in case (`coins` → store currency, `item` → weapon, nades, etc..)
 - "name_of_item" - name of the item or amout of coins that will player recive
 
+![img](https://i.imgur.com/vnzAXkf.gif)
+
 ***
 
 # EXAMPLE
@@ -79,4 +81,4 @@
 }
 ```
 # RESULT
-![Result](https://i.imgur.com/claINx6.gif)
+![Result](https://i.imgur.com/3aUvFTH.gif)
