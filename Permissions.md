@@ -1,5 +1,5 @@
 # EXPLANATION
-* You are able to create your own VIP classes
+* You are able to create your own VIP classes and assign them features
 * Most of the features have option to select which VIP class can use the benefit
 * You can give VIP class flags
 # HOW TO CREATE OWN VIP CLASS
