@@ -1,5 +1,5 @@
 # EXPLANATION
 * You are able to create your own VIP classes
-* Most of the plugins have option to select which VIP class can use the benefit
+* Most of the features have option to select which VIP class can use the benefit
 # HOW TO CREATE OWN VIP CLASS
 * [Click here](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-create-own-VIP-class)
