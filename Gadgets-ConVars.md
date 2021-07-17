@@ -13,4 +13,4 @@ ConVar | Description
 `sm_gadgets_ladderboost` | Faster climbing on ladder for VIP players<br />`1` = enabled<br />`0` = disabled
 `sm_gadgets_norecoil` | Norecoil for VIP players<br />`1` = enabled<br />`0` = disabled
 `sm_gadgets_noscope_crosshair` | Noscope crosshair for sniper rifles VIP players<br />`1` = enabled<br />`0` = disabled
-`sm_gadgets_typeofvip` | Who will get these gadgets ?<br />`2` = only VIP+<br />`1` = VIP and VIP+
+`sm_gadgets_typeofvip` | Who will get these gadgets ?
