@@ -25,12 +25,14 @@ ConVar | Description
 ### Infinity ammo
 ConVar | Description
 ---|---
+`sm_infinity_ammo_viptype` | Who can use infinity ammo ?
 `sm_infinity_ammo_guns` | Infinity ammo for specific type of gun (don't use spacer) [max. 6 guns]
 `sm_infinity_ammo_status` | Infinity ammo for guns <br />`1` = enabled<br />`0` = disabled
 
 ### Parachute
 ConVar | Description
 ---|---
+`sm_vip_parachute_viptype` | Who can use parachute ?
 `sm_parachute` | Parachute for VIP players <br />`1` = enabled<br />`0` = disabled
 `sm_parachute_fallspeed` | Max fall speed, maximum is `1000.0`
 
@@ -43,6 +45,7 @@ ConVar | Description
 ### Roll the dice
 ConVar | Description
 ---|---
+`sm_vip_rollthedice_viptype` | Who can use roll the dice ?
 `sm_rollhp` | How much HP will player get from dice
 `sm_rollmoney` | How much money will player get from dice
 `sm_rollspeed` | How much speed will player get from dice
@@ -60,11 +63,13 @@ ConVar | Description
 ### Backstab protection
 ConVar | Description
 ---|---
+`sm_vip_back_stab_viptype` | Who can use back stab ?
 `sm_vip_back_stab` | Protection from backstab with knife<br />`1` = enabled<br />`0` = disabled
 
 ### Beam
 ConVar | Description
 ---|---
+`sm_vip_beam_viptype` | Who can use beams ?
 `sm_vip_beam` | Do you want use beam ?<br />`1` = enabled<br />`0` = disabled
 `sm_vip_beam_end_range` | Ending range of the beam
 `sm_vip_beam_life_of_beam` | Life of the beam
@@ -75,11 +80,13 @@ ConVar | Description
 ### Bodycolor
 ConVar | Description
 ---|---
+`sm_vip_bodycolor_viptype` | Who can use bodycolors ?
 `sm_vip_bodycolor` | Do you want use bodycolor ?<br />`1` = enabled<br />`0` = disabled
 
 ### Bonuses for the VIP players
 ConVar | Description
 ---|---
+`sm_vip_bonus_viptype` | Who can use bonuses ?
 `sm_vip_bonus_armor` | Every round VIP player will get bonus armor<br />`1` = enabled<br />`0` = disabled
 `sm_vip_bonus_defusekit` | Every round VIP player will get defusekit<br />`1` = enabled<br />`0` = disabled
 `sm_vip_bonus_doublejump` | Double jump for VIP<br />`1` = enabled<br />`0` = disabled
@@ -92,6 +99,7 @@ ConVar | Description
 ### Options for the VIP players
 ConVar | Description
 ---|---
+`sm_vip_choose_viptype` | Who can use choose benefits ?
 `sm_vip_choose_bhop` | Bhop for VIP<br />`1` = enabled<br />`0` = disabled
 `sm_vip_choose_deaglechoose` | VIP can on/off bonus deagle<br />`1` = enabled<br />`0` = disabled
 `sm_vip_choose_grenadeschoose` | VIP can on/off bonus grenades<br />`1` = enabled<br />`0` = disabled
@@ -108,23 +116,27 @@ ConVar | Description
 ### NoFall Damage
 ConVar | Description
 ---|---
+`sm_vip_regeneration_viptype` | Who can use no fall damage ?
 `sm_vip_falldamage` | No Fall damage for vip<br />`1` = enabled<br />`0` = disabled
 
 ### Fast reload
 ConVar | Description
 ---|---
+`sm_vip_fastreload_viptype` | Who can use fast reload ?
 `sm_vip_fastreload` | Option for fast reload<br />`2` = all guns<br />`1` = only defined guns<br />`0` = disabled
 `sm_vip_fastreload_type` | Fast reload for defined gun
 
 ### Glow
 ConVar | Description
 ---|---
+`sm_vip_glow_viptype` | Who can use glow ?
 `sm_vip_glow` | VIP can choose color of glow<br />`1` = enabled<br />`0` = disabled
 `sm_vip_glow_see` | Who can see VIP glow ?<br />`1` = only team<br />`0` = everyone
 
 ### Gun Menu
 ConVar | Description
 ---|---
+`sm_vip_guns_viptype` | Who can use gun menu ?
 `sm_vip_guns_halftime` | If you want reset gun menu and respawn on halftime<br />`1` = enabled<br />`0` = disabled
 `sm_vip_guns_menu` | Gun menu for VIP<br />`1` = enabled<br />`0` = disabled
 `sm_vip_guns_rounds` | How long gun menu will not work (number have to be one number higher like: 3 + 1 = 3 rounds)
@@ -134,6 +146,7 @@ ConVar | Description
 ### Health bonuses
 ConVar | Description
 ---|---
+`sm_vip_healthbonus_viptype` | Who can use health bonuses ?
 `sm_vip_health_bonus` | Bonus HP for kill<br />`higer than 0` = `X` HP<br />`0` = disabled
 `sm_vip_health_maximum_hp` | Maximum HP, what VIP can have<br />`higer than 0` = `X` HP<br />`0` = infinity
 `sm_vip_health_spawn` | Starting HP on round start<br />`higer than 0` = `X` HP<br />`0` = disabled
@@ -142,6 +155,7 @@ ConVar | Description
 ### Hit Effect
 ConVar | Description
 ---|---
+`sm_vip_hit_popeffect_viptype` | Who can use hit effects ?
 `sm_vip_hit_popeffect` | Hit marker effect<br />`1` = enabled<br />`0` = disabled
 
 ### VIP Icon
@@ -164,6 +178,7 @@ ConVar | Description
 ### VIP models (if you using More models module, turn this off!)
 ConVar | Description
 ---|---
+`sm_vip_model_viptype` | Who can use models ?
 `sm_vip_model` | VIP model<br />`1` = enabled<br />`0` = disabled
 `sm_vip_model_ct` | VIP model for vip players (CT side)
 `sm_vip_model_t` | VIP model for vip players (T side)
@@ -171,6 +186,7 @@ ConVar | Description
 ### Money for VIP
 ConVar | Description
 ---|---
+`sm_vip_money_viptype` | Who can use money bonuses ?
 `sm_vip_money_hitmoney` | Bonus money for VIP for hit player<br />`1` = enabled<br />`0` = disabled
 `sm_vip_money_killmoney` | Money for VIP for killing players<br />`1` = enabled<br />`0` = disabled
 `sm_vip_money_roundextra_money` | How much money will VIP get on every round start ?<br />`higer than 0` = `X` money<br />`0` = disabled
@@ -178,6 +194,7 @@ ConVar | Description
 ### More grenades
 ConVar | Description
 ---|---
+`sm_vip_nades_viptype` | Who can use nade bonuses ?
 `sm_vip_nades_flash_amout` | Amout of flash grenades that can VIP carry/buy<br />`higer than 0` = `X` nades<br />`0` = disabled
 `sm_vip_nades_grenades_amout` | Amout of other grenades that can player carry/buy<br />`higer than 0` = `X` nades<br />`0` = disabled
 `sm_vip_nades_he_amout` | Amout of he grenades that can VIP carry/buy<br />`higer than 0` = `X` nades<br />`0` = disabled
@@ -185,18 +202,21 @@ ConVar | Description
 ### He grenade power and radius
 ConVar | Description
 ---|---
+`sm_vip_nades_viptype` | Who can use nade powers ?
 `sm_vip_nades_he_power` | Power of hegrenade<br />`higer than 0` = `X` power<br />`0` = disabled
 `sm_vip_nades_he_radius` | Radius of hegrenade<br />`higer than 0` = `X` radius<br />`0` = disabled
 
 ### Nades protection
 ConVar | Description
 ---|---
+`sm_vip_nades_viptype` | Who can use nade protection ?
 `sm_vip_nades_own_flash` | Protection from flashing him self with own flashbang<br />`1` = enabled<br />`0` = disabled
 `sm_vip_nades_own_nade` | Protection from damage of his own nades<br />`1` = enabled<br />`0` = disabled
 
 ### Prices for items
 ConVar | Description
 ---|---
+`sm_vip_guns_viptype` | Who can buy this items ?
 `sm_vip_price_healthshot` | Price for healthshot<br />`higer than 0` = `X` cost<br />`0` = disabled
 `sm_vip_price_heavy_suit` | Price for heavy assault suit<br />`higer than 0` = `X` cost<br />`0` = disabled
 `sm_vip_price_shield` | Price for shield<br />`higer than 0` = `X` cost<br />`0` = disabled
@@ -204,12 +224,14 @@ ConVar | Description
 ### Regeneration
 ConVar | Description
 ---|---
+`sm_vip_regeneration_viptype` | Who can use regeneration ?
 `sm_vip_regeneration` | Regeneration for VIP players every X sec after VIP get damage<br />`1` = enabled<br />`0` = disabled
 `sm_vip_regenhp` | How many HP will VIP get after X sec<br />`1` = enabled<br />`0` = disabled
 
 ### Shop
 ConVar | Description
 ---|---
+`sm_vip_shop_viptype` | Who can use shop ?
 `sm_vip_shop` | Shop for VIP<br />`1` = enabled<br />`0` = disabled
 `sm_vip_shop_deagle` | Price of Deagle
 `sm_vip_shop_getcredit` | How much credits VIP get for kill
@@ -222,12 +244,14 @@ ConVar | Description
 ### Sound menu
 ConVar | Description
 ---|---
+`sm_vip_sound_viptype` | Who can use sounds ?
 `sm_vip_sound` | Sounds for VIP<br />`higer than 0` = enabled and `X` sec cooldown for using<br />`0` = disabled
 `sm_vip_sound_volume` | Volume of sounds
 
 ### Respawn (if you want disable the respawn feature, use `"sm_vip_spawnuses" "0"`)
 ConVar | Description
 ---|---
+`sm_vip_respawn_viptype` | Who can use respawn functions ?
 `sm_vip_spawn_function` | Spawn function<br />`1` = every round can use the respawn<br />`0` = only X times in the map can use the respawn (depends on `sm_vip_spawnuses` & `sm_vip_spawnuses_plus`)
 `sm_vip_spawnbodycolor` | Bodycolor respawn<br />`1` = enabled<br />`0` = disabled
 `sm_vip_spawnprotection` | Spawn protection in sec<br />`higer than 0` = `X` sec<br />`0` = disabled
@@ -239,6 +263,7 @@ ConVar | Description
 ### Scoreboard tags and chat tags
 ConVar | Description
 ---|---
+`sm_vip_tag_viptype` | Who can use tags ?
 `sm_vip_tag_chattag_color` | Chat color for the VIP players
 `sm_vip_tag_chattags` | Chat tag for VIP players<br />`1` = enabled<br />`0` = disabled
 `sm_vip_tag_scoreboardtags` | Tags using<br />`2` = VIP can choose tag<br />`1` = VIP will have only [VIP] before name<br />`0` = disabled
@@ -246,5 +271,6 @@ ConVar | Description
 ### Trails
 ConVar | Description
 ---|---
+`sm_vip_trail_viptype` | Who can use trails ?
 `sm_vip_trail` | Chat color for the VIP players<br />`1` = enabled<br />`0` = disabled
 `sm_vip_trail_see` | Chat tag for VIP players<br />`1` = everyone can see the trails<br />`0` = only the owner of the trail can see his own trail
