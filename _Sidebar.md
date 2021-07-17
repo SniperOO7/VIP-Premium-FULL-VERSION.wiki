@@ -36,6 +36,7 @@
 
 ### Tutorials
 * Configs
+    * [Add new vip classes](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-create-own-VIP-class)
     * [Add new pet](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets)
     * [Add new particles](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles)
     * [Add new models](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-player-models)
