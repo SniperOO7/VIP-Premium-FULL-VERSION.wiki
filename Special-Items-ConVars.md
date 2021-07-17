@@ -14,4 +14,4 @@ ConVar | Description
 `sm_csgo_shield` | VIP player will get every spawn CS:GO shield<br />`1` = enabled<br />`0` = disabled
 `sm_custom_command_turret` | Custom command for spawning turret
 `sm_specialitems_takeitems` | Only VIP players can take the items from ground<br />`1` = enabled<br />`0` = disabled
-`sm_specialitems_typeofvip` | Who will get this items<br />`2` = only VIP+ player will get it<br />`1` = VIP+ or VIP player will get it
+`sm_specialitems_typeofvip` | Who will get this items ?
