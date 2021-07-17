@@ -69,4 +69,4 @@
 }
 ```
 # RESULT
-![Imgur](https://imgur.com/UnzJyYb.gif)
+![Result](https://i.imgur.com/UnzJyYb.gif)
