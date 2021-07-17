@@ -4,8 +4,7 @@
 ConVar | Description
 ---|---
 `sm_owner_of_steamid` | Steamid of the server owner (mean: steamid who bought the plugin)
-`sm_vip_system_bonusvip` | Which versions of VIP's do you want use ? <br />`1` = VIP+ and VIP<br />`0` = only VIP
-`sm_vip_system_trial` | Trial test VIP for players <br />`1` = enabled<br />`0` = disabled
+`sm_vip_system_trial` | Trial test VIP for players (using playtime vip module) <br />`1` = enabled<br />`0` = disabled
 `sm_vip_system_typeofsystem` | Which one will system use ? <br />`1` = Only MySQL<br />`0` = MySQL and Flags
 
 ### Custom Commands Cvars
@@ -18,7 +17,6 @@ ConVar | Description
 `sm_custom_command_removevip` | Custom commands of the removevip command
 `sm_custom_command_setvip` | Custom commands of the setvip command
 `sm_custom_command_tag` | Custom commands of the tag menu
-`sm_custom_command_testvip` | Custom commands of the testvip command
 `sm_custom_command_trail` | Custom commands of the trail menu
 `sm_custom_command_vip` | Custom commands of the vip main menu
 `sm_custom_command_vipsettings` | Custom commands of the vipsettings menu
