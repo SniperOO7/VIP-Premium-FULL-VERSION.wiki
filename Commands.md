@@ -39,10 +39,6 @@
 **Description: `Main vip menu.`**<br />
 **Permissions: `none.`**<br />
 
-### /viptest
-**Description: `Command for test vip.`**<br />
-**Permissions: `none.`**<br />
-
 ### /tag
 **Description: `Menu with tags.`**<br />
 **Permissions: `VIP.`**<br />
