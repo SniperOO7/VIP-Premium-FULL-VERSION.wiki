@@ -1,39 +1,39 @@
 # Main plugin
 ### /gun (aliases: /gunmenu /guns)
 **Description: `Opening the gun menu.`**<br />
-**Permissions: `VIP or VIP+ or TESTVIP.`**<br />
+**Permissions: `VIP.`**<br />
 
 ### /heavysuit, /shield, /healthshot
 **Description: `Allow you to buy item for the money.`**<br />
-**Permissions: `VIP or VIP+ or TESTVIP.`**<br />
+**Permissions: `VIP.`**<br />
 
 ### /vipshop
 **Description: `Allow to VIP player to open the shop.`**<br />
-**Permissions: `VIP or VIP+ or TESTVIP.`**<br />
+**Permissions: `VIP.`**<br />
 
 ### /trail
 **Description: `Menu with trails.`**<br />
-**Permissions: `VIP or VIP+ or TESTVIP.`**<br />
+**Permissions: `VIP.`**<br />
 
 ### /glow
 **Description: `Menu with glows.`**<br />
-**Permissions: `VIP or VIP+ or TESTVIP.`**<br />
+**Permissions: `VIP.`**<br />
 
 ### /beam
 **Description: `Menu with beams.`**<br />
-**Permissions: `VIP or VIP+ or TESTVIP.`**<br />
+**Permissions: `VIP.`**<br />
 
 ### /roll
 **Description: `Roll the dice, you can get some bonus.`**<br />
-**Permissions: `VIP or VIP+ or TESTVIP.`**<br />
+**Permissions: `VIP.`**<br />
 
 ### /sound
 **Description: `Menu with sound that can VIP player play.`**<br />
-**Permissions: `VIP or VIP+ or TESTVIP.`**<br />
+**Permissions: `VIP.`**<br />
 
 ### /vipsetting
 **Description: `VIP settings.`**<br />
-**Permissions: `VIP or VIP+ or TESTVIP.`**<br />
+**Permissions: `VIP.`**<br />
 
 ### /vip
 **Description: `Main vip menu.`**<br />
@@ -45,11 +45,11 @@
 
 ### /tag
 **Description: `Menu with tags.`**<br />
-**Permissions: `VIP or VIP+ or TESTVIP.`**<br />
+**Permissions: `VIP.`**<br />
 
 ### /respawn
 **Description: `Command for respawning, when VIP is dead.`**<br />
-**Permissions: `VIP or VIP+ or TESTVIP.`**<br />
+**Permissions: `VIP.`**<br />
 
 ### /viptime
 **Description: `Command for get expiration date of VIP.`**<br />
