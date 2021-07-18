@@ -23,7 +23,7 @@ sm_gadgets_typeofvip "1" //VIP ID 1 (only VIP class with ID 1 can use it)
 **You have to stick to the formation of the file:**
 - `"VIP_Classes"`
 - "name" - name in menu
-- "flag" - flag that will player get (max is 1) [click here](https://wiki.alliedmods.net/Checking_Admin_Flags_(SourceMod_Scripting))
+- "flag" - flag that will player get (max is 20) [click here](https://wiki.alliedmods.net/Checking_Admin_Flags_(SourceMod_Scripting))
 - `"VIP_benefits"`
 - first column (example "VIP") have to be same as in `VIP_Classes` ("name")
 - other column are same as alwayes
@@ -40,7 +40,7 @@ sm_gadgets_typeofvip "1" //VIP ID 1 (only VIP class with ID 1 can use it)
 	"1" //ID of class (don't use 0)
 	{
 		"name"		"VIP" //name in menu
-		"flag"		"0" //flag that will player get (max is 1) https://wiki.alliedmods.net/Checking_Admin_Flags_(SourceMod_Scripting)
+		"flag"		"0,15,16" //flag that will player get (max is 20) https://wiki.alliedmods.net/Checking_Admin_Flags_(SourceMod_Scripting)
 	}
 }
 "VIP_benefits" //VIP benefits menu (don't change this!)
