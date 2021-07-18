@@ -1,4 +1,5 @@
 **`7.5 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Added option to add more than one flag to VIP class and updated Case opening module
 * Added new update that allow you create your own VIP classes (max is 20)
 * All modules are updated to cooperate with a new update in main plugin
 
