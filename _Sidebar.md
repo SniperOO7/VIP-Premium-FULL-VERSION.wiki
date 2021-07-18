@@ -45,7 +45,7 @@
     * [Add new tags](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-tags)
     * [Add more cases or items](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-cases-or-items)
     * [Add lines in the menu about VIP](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-change-or-add-lines-in-the-menu-about-VIP)
-    * [Change others configs files](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-change-others-configs-files)
+    * [Edit others configs files](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-change-others-configs-files)
 * Others
     * [Automatic VIP](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-make-VIP-automatic)
     * [Add files to automatic download](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-files-to-automatic-download)
