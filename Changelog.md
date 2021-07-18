@@ -1,3 +1,7 @@
+**`7.5 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Added new update that allow you create your own VIP classes (max is 20)
+* All modules are updated to cooperate with a new update in main plugin
+
 **`7.4 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 * Fixed bug in Case opening `1.2`
 * Added new modules Case opening `1.1` and Music kits `1.0`
