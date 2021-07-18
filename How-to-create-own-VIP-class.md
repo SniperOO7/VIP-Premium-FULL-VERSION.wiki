@@ -31,7 +31,9 @@ sm_gadgets_typeofvip "1" //VIP ID 1 (only VIP class with ID 1 can use it)
 ***
 
 # EXAMPLE
+- **CREATING NEW VIP CLASS**
 ![Imgur](https://i.imgur.com/OipDq4P.gif)
+- **EXAMPLE OF CREATING NEW VIP CLASS**
 ```
 "VIP_Classes" //VIP classes (don't change this)
 {
