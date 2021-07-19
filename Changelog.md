@@ -1,6 +1,11 @@
+**`7.6 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Fixed problem with hitmarkers
+* Added cvar for no fall damage
+
 **`7.5 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 * Added option to add more than one flag to VIP class and updated Case opening module `1.4`
 * Added new update that allow you create your own VIP classes (max is 20)
+* Added new cvars to plugins
 * All modules are updated to cooperate with a new update in main plugin
 
 **`7.4 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
