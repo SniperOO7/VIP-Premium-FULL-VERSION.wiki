@@ -116,7 +116,7 @@ ConVar | Description
 ### NoFall Damage
 ConVar | Description
 ---|---
-`sm_vip_regeneration_viptype` | Who can use no fall damage ?
+`sm_vip_falldamage_viptype` | Who can use no fall damage ?
 `sm_vip_falldamage` | No Fall damage for vip<br />`1` = enabled<br />`0` = disabled
 
 ### Fast reload
