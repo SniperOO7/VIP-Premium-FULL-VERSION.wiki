@@ -1,4 +1,5 @@
 **`7.7 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Added new module Ghost `1.1`
 * Added option to give player VIP forever
 * Added new fix to bhop
 
