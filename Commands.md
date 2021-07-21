@@ -123,3 +123,18 @@
 **Description: `Get amout of coins`**<br />
 **Permissions: `none.`**<br />
 **Module: `Store`**<br />
+
+### /ghost (aliases: /ghostmenu)
+**Description: `Open ghost menu`**<br />
+**Permissions: `ghost.`**<br />
+**Module: `Ghost`**<br />
+
+### /backpack
+**Description: `Open backpack menu`**<br />
+**Permissions: `none.`**<br />
+**Module: `Backpack`**<br />
+
+### /mk (aliases: /musickit)
+**Description: `Open music kits menu`**<br />
+**Permissions: `none.`**<br />
+**Module: `Music Kits`**<br />
