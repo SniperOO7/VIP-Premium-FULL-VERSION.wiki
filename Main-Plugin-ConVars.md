@@ -101,6 +101,7 @@ ConVar | Description
 ---|---
 `sm_vip_choose_viptype` | Who can use choose benefits ?
 `sm_vip_choose_bhop` | Bhop for VIP<br />`1` = enabled<br />`0` = disabled
+`sm_vip_choose_bhop_fix` | Fixing bhop<br />`1` = enabled<br />`0` = disabled
 `sm_vip_choose_deaglechoose` | VIP can on/off bonus deagle<br />`1` = enabled<br />`0` = disabled
 `sm_vip_choose_grenadeschoose` | VIP can on/off bonus grenades<br />`1` = enabled<br />`0` = disabled
 `sm_vip_choose_grenadespack` | Grenade pack<br />`1` = only ON/OFF premaded nade pack<br />`0` = let player choose grenade pack
