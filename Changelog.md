@@ -1,3 +1,7 @@
+**`7.7 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Added option to give player VIP forever
+* Added new fix to bhop
+
 **`7.6 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 * Fixed no VIP permissions problem
 * Fixed problem with hitmarkers
