@@ -15,7 +15,7 @@
 - `"Crate_List"`
 - "name" - name that will be used in menu and also in `"Crate_Items"`
 - "model" - model of crate (use only csgo official models)
-- "viptype" - which player can use it (VIP = 1, VIP+ = 2, PLAYER = 0)
+- "viptype" - which vip type can use it ?
 - "coins" - price of the crate (using VIP Store module)
 - `"Crate_Items"`
 - **warning:** don't forget that you have to use there name of the case, that you using in `"Crate_List"`
@@ -34,7 +34,7 @@
 	{
 		"name"			"Chroma2 crate"
 		"model"			"models/props/crates/csgo_drop_crate_chroma2.mdl"
-		"viptype"		"1"
+		"viptype"		"1,2,3"
 		"coins"			"30"
 	}
 }
