@@ -13,7 +13,7 @@
 - "name" - it's a name that will be displayed in the menu
 - "modelpath" - path of the model
 - "side" - which side will have this model (TT - terrorist, CT - counter-terrorist, BOTH - both sides)
-- "viptype" - which player can use this (0 = PLAYER, VIP = 1, VIP+ = 2)
+- "viptype" - which player can use this ?
 
 ***
 
@@ -24,6 +24,6 @@
 	"name" 		"SWAT variant G"
 	"modelpath"     "models/player/custom_player/legacy/ctm_swat_variantg.mdl"
 	"side" 		"BOTH"
-	"viptype" 	"1"
+	"viptype" 	"1,2,3"
 }
 ```
