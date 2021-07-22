@@ -6,7 +6,7 @@
 * Added new fix to bhop
 
 **`7.6 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
-* Fixed no VIP permissions problem
+* Fixed bug (normal players have permissions to use VIP features)
 * Fixed problem with hitmarkers
 * Added cvar for no fall damage
 
