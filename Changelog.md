@@ -1,5 +1,6 @@
 **`7.7 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 * Updated module Ghost `1.1` (added ghost hats, added third/first person)
+* Fixed bugs with forever VIP in database endrealtime and fixed join/disconnect messages
 * Added new module Ghost `1.0`
 * Added option to give player VIP forever
 * Added new fix to bhop
