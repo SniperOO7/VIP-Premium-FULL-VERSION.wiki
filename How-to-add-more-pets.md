@@ -27,7 +27,7 @@
 - "death_sound" - sound of pet death animation
 - "animationcooldown" - cooldown of animation in seconds
 - "scale" - scale of the model
-- "viptype" - type of vip, who can use it (0 = PLAYER, VIP = 1, VIP+ = 2)
+- "viptype" - type of vip, who can use it ?
 - "coins" - price of the pet (0 = don't have a price)
 
 ***
@@ -52,7 +52,7 @@
 	"death_sound" ""
 	"animationcooldown" "4"
 	"scale" "0.0"
-	"viptype" "1"
+	"viptype" "1,2,3"
 	"coins" "40"
 }
 ```
