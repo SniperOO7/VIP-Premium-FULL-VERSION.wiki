@@ -14,7 +14,7 @@
 - "name" - it's a name that will be displayed in the menu
 - "position" - positions of the particle
 - "angles" - angles of the particle
-- "viptype" - which player can use this (0 = PLAYER, VIP = 1, VIP+ = 2)
+- "viptype" - which type of vip can use this ?
 - "coins" - how much this particle will cost (0 = for free)
 
 ***
@@ -26,7 +26,7 @@
 	"name" "Fire Trail Red"
 	"position" "0.0;0.0;0.0"
 	"angles" "0.0;0.0;0.0"
-	"viptype" "1"
+	"viptype" "1,2,3"
 	"coins" "0"
 }
 ```
