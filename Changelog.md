@@ -1,4 +1,5 @@
 **`7.9 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Fixed hitmarker
 * Added option to change main VIP settings menu
 * Added option to change main VIP menu
 * Added VIP log in database
