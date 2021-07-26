@@ -1,4 +1,5 @@
 **`7.9 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Added option to change main VIP menu
 * Added VIP log in database
 
 **`7.8 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
