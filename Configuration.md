@@ -8,11 +8,11 @@
 - ### Cfg files (ConVars)
     - cfg files allow to you enable/disable features, change some things in features (amout of speed, hp etc..)
     - all convars are listed on the right side of the panel
-    - cfg files are automaticly created after the plugin is installed and they can be found in folder `csgo/cfg/sourcemod`
+    - cfg files are automaticly created after the plugin is installed and they can be found in folder `csgo/cfg/sourcemod/`
 - ### Config files (KeyValues)
     - config files allow to you change the menus, add something new to menu, add new files to download table
     - every section in config have different functions (read the instruction in configs or look on tutorials on the right side of the panel)
-    - configs files can be found in folder `csgo/addons/sourcemod/configs/vip_premium`
+    - configs files can be found in folder `csgo/addons/sourcemod/configs/vip_premium/`
 
 Config | Description
 ---|---
