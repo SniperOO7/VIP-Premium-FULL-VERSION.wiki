@@ -12,6 +12,7 @@
 - ### Config files (KeyValues)
     - config files allow to you change the menus, add something new to menu, add new files to download table
     - every section in config have different functions (read the instruction in configs or look on tutorials on the right side of the panel)
+    - configs files can be found in folder `csgo/addons/sourcemod/configs/vip_premium`
 
 Config | Description
 ---|---
