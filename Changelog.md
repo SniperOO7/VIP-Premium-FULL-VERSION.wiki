@@ -1,3 +1,7 @@
+**`8.0 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Fixed some modules due to new event
+* Added new event, that will fix permission problem
+
 **`7.9 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 * New version of particle module (new trails, head, auras particles) `1.8`
 * Fixed problem with error in ghost module `1.2`
