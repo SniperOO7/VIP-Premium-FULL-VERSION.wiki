@@ -1,4 +1,5 @@
 **`8.0 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* New update in cosmetic effects module (detonation effects of grenades) `1.8`
 * Fixed some modules due to new event
 * Added new event, that will fix permission problem
 
