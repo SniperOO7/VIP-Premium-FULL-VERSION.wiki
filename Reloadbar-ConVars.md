@@ -1,4 +1,4 @@
-# EDITING THE PETS CONVARS
+# EDITING THE RELOAD BAR CONVARS
 - **Tutorial how to edit these files: [CLICK HERE](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-edit-cfg-files)**
 
 ConVar | Description
