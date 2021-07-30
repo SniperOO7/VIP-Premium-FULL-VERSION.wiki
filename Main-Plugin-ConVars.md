@@ -5,7 +5,6 @@ ConVar | Description
 ---|---
 `sm_owner_of_steamid` | Steamid of the server owner (mean: steamid who bought the plugin)
 `sm_vip_system_trial` | Trial test VIP for players (using playtime vip module) <br />`1` = enabled<br />`0` = disabled
-`sm_vip_system_typeofsystem` | Which one will system use ? <br />`1` = Only MySQL<br />`0` = MySQL and Flags
 
 ### Custom Commands Cvars
 ConVar | Description
