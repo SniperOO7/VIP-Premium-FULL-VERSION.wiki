@@ -24,7 +24,7 @@ Config | Description
 `backpacks_modules.cfg` | Allow to edit/add new backpacks
 `balls_modules.cfg` | Allow to edit/add new balls
 `csgocrates_modules.cfg` | Allow to edit/add new crates, change price and add new items to crates
-`menus_modules.cfg` | Allow to edit nade trail colors, tracer colors, edit spawn/death effects
+`menus_modules.cfg` | Allow to edit nade trail colors, tracer colors, edit spawn/death effects, edit detonation effects
 `moremodels_modules.cfg` | Allow to edit/add new models for vip players
 `musickits_modules.cfg` | Allow to edit/add new music kits
 `nadesmodels_modules.cfg` | Allow to edit/add new nades models
