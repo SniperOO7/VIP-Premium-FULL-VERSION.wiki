@@ -38,7 +38,7 @@ ConVar | Description
 ### Reserved slots
 ConVar | Description
 ---|---
-`sm_reserved_amout_server_slots` | Amout of server slots,<br />`0` = automaticly find amout of slots on server (sv_visiblemaxplayers)
+`sm_reserved_amout_server_slots` | Amout of server slots<br />`0` = automaticly find amout of slots on server (sv_visiblemaxplayers)
 `sm_reserved_slots` | Number of reserved player slots
 `sm_reserved_kickway` | When is server full ?<br />`1` = kick player with highest ping<br />`0` = kick last joined player if it's possible
 
