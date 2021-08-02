@@ -477,7 +477,7 @@
 	{
 		"name" "vixr_niz"
 	}
-	
+}
 "drag2death_toten"
 {
 	"1"
