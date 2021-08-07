@@ -1,4 +1,6 @@
 **`8.0 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Update for effects module (added body cleaner) `1.7`
+* New translation for kick messages
 * Fixed some bugs in main plugin, added new reserved slots options, fixed some modules
 * New update in cosmetic effects module (detonation effects of grenades) `1.8`
 * Fixed some modules due to new event
