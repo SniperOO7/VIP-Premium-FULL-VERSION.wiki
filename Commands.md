@@ -138,3 +138,8 @@
 **Description: `Open music kits menu`**<br />
 **Permissions: `none.`**<br />
 **Module: `Music Kits`**<br />
+
+### /smokecolor
+**Description: `Open smoke color menu`**<br />
+**Permissions: `none.`**<br />
+**Module: `Smoke color`**<br />
