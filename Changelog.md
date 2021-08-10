@@ -1,5 +1,5 @@
 **`8.1 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
-* Added option to disable features
+* Added option to disable features from other plugins
 
 **`8.0 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 * Update for effects module (added body cleaner) `1.7`
