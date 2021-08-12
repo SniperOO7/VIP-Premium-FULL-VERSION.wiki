@@ -147,3 +147,8 @@
 **Description: `Open smoke color menu`**<br />
 **Permissions: `none.`**<br />
 **Module: `Smoke color`**<br />
+
+### /skybox
+**Description: `Open skybox menu`**<br />
+**Permissions: `none.`**<br />
+**Module: `Skybox module`**<br />
