@@ -7,6 +7,10 @@
 **Description: `Allow you to buy item for the money.`**<br />
 **Permissions: `VIP.`**<br />
 
+### /hitmarker (aliases: /marker)
+**Description: `Hit Marker settings.`**<br />
+**Permissions: `VIP.`**<br />
+
 ### /vipshop
 **Description: `Allow to VIP player to open the shop.`**<br />
 **Permissions: `VIP.`**<br />
