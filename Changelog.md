@@ -1,4 +1,6 @@
 **`8.1 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Fixed ghost module and ball module
+* Added option to disable benefits menu
 * Added option to disable features from other plugins
 
 **`8.0 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
