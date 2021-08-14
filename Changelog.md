@@ -1,4 +1,5 @@
 **`8.1 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Fixed bug with custom commands
 * Some little fixes
 * Fixed ghost module and ball module
 * Added option to disable benefits menu
