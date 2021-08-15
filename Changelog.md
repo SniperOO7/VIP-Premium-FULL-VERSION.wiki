@@ -1,4 +1,6 @@
 **`8.1 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Menu updates
+* Parachute update (you can now add custom parachutes)
 * Fixed bug with custom commands
 * Some little fixes
 * Fixed ghost module and ball module
