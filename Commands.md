@@ -152,3 +152,8 @@
 **Description: `Open skybox menu`**<br />
 **Permissions: `none.`**<br />
 **Module: `Skybox module`**<br />
+
+### /specialround
+**Description: `Open special round menu`**<br />
+**Permissions: `none.`**<br />
+**Module: `Special rounds module`**<br />
