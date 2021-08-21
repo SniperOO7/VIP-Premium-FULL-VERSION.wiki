@@ -31,6 +31,7 @@
    * [Case opening](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Caseopening-ConVars)
    * [Music kits](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Musickits-ConVars)
    * [Ghost](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Ghost-ConVars)
+   * [Special Rounds](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Special-Rounds-ConVars)
 
 ### Features
 * [List of features](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION#list-of-features)
