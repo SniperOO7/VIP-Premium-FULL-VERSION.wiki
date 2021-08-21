@@ -9,7 +9,7 @@
 
 # HOW TO USE VIP CLASSES IN CVARS/CONFIGS
 
-- Every VIP class have own `ID of class` (see in example) and this ID you have to use in cvars and configs
+- Every VIP class have own `ID of class` (see in example) and this ID you have to use in cvars, configs and commands
 - When you want use one benefit/feature for more VIP classes you have to do this like this: 
 ```
 sm_gadgets_typeofvip "1,2,3" //VIP ID 1, VIP ID 2, VIP ID 3 (all these VIP class with these ID's can use it)
