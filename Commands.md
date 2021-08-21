@@ -56,8 +56,9 @@
 **Permissions: `none.`**<br />
 
 # Admin commands
-### /setvip
+### /setvip "STEAMID" "Days" "ID of class"
 **Description: `Set vip to the player`**<br />
+**Formating:**<br />- `STEAMID have to have this formate STEAM_0:1:55975235`<br />- `Days have to be whole number like 5, 10, 12 etc..`<br />- `ID of class is from classes.cfg`<br />
 **Permissions: `ADMFLAG_ROOT.`**<br />
 
 ### /removevip
