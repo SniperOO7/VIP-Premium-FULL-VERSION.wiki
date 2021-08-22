@@ -7,7 +7,7 @@
 - [Example](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#EXAMPLE)
 - [Result](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-particles#RESULT)
 
-# HOW TO USE VIP CLASSES IN CVARS/CONFIGS
+# HOW TO USE VIP CLASSES IN CVARS/CONFIGS/COMMANDS
 
 - Every VIP class have own `ID of class` (see in example) and this ID you have to use in cvars, configs and commands
 - When you want use one benefit/feature for more VIP classes you have to do this like this: 
@@ -17,6 +17,10 @@ sm_gadgets_typeofvip "1,2,3" //VIP ID 1, VIP ID 2, VIP ID 3 (all these VIP class
 - If you want that only one VIP class have a certain benefit/feature, do it like this:
 ```
 sm_gadgets_typeofvip "1" //VIP ID 1 (only VIP class with ID 1 can use it)
+```
+- If you want to use it in commands
+```
+sm_setvip "STEAM_0:1:60748965" "10" "1" //player will get VIP class with ID 1 on 10 days
 ```
 
 # INSTRUCTIONS
