@@ -1,4 +1,5 @@
 **`8.2 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Update in Special Rounds module
 * Changed some names of configs
 * Fixed some little bugs
 
