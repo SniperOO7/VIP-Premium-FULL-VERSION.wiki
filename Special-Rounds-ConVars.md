@@ -12,3 +12,4 @@ ConVar | Description
 `sm_specialrounds_requireplayers` | Amout of players to be able to start the vote
 `sm_specialrounds_removeweapons` | Removing player old weapons<br />`1` = Remove weapons after special round<br />`0` = disabled
 `sm_specialrounds_cashback` | Cashback for their old weapons<br />`1` = players will recive back their money for items before round<br />`0` = disable
+`sm_specialrounds_disablevip` | Disable VIP features in special round ?<br />`1` = Yes<br />`0` = No
