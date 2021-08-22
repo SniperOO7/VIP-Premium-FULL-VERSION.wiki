@@ -93,7 +93,7 @@ ConVar | Description
 `sm_vip_bonus_doublejump` | Double jump for VIP<br />`1` = enabled<br />`0` = disabled
 `sm_vip_bonus_doublejump_boost` | How much will boost double jump<br />`1` = enabled<br />`0` = disabled
 `sm_vip_bonus_gravity` | Gravity for vip<br />`1` = enabled<br />`0` = disabled
-`sm_vip_bonus_healthshot` | Every round VIP+ player will get healthshot<br />`1` = enabled<br />`0` = disabled
+`sm_vip_bonus_healthshot` | Every round VIP player will get healthshot<br />`1` = enabled<br />`0` = disabled
 `sm_vip_bonus_nades` | Every round VIP player will get nades<br />`1` = enabled<br />`0` = disabled
 `sm_vip_bonus_speed` | Speed for vip<br />`1` = enabled<br />`0` = disabled
 
