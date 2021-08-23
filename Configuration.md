@@ -33,4 +33,5 @@ Config | Description
 `pets_modules.cfg` | Allow to edit/add new pets
 `skybox.ini` | Allow to edit/add new skyboxes
 `smokecolors_modules.cfg` | Allow to edit/add new smoke colors
+`csgocrates_modules.cfg` | Allow to edit/add new crates
 `specialrounds_modules.cfg` | Allow to edit/add new special rounds
