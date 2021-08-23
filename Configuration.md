@@ -17,14 +17,15 @@
 Config | Description
 ---|---
 `classes.cfg` | Allow to you create new vip classes and menu with listed features
-`main_menus.cfg` | Allow to you edit main vip (**/vip**) & vip settings (**/vipsettings**) menu
-`menus.cfg` | Allow to add new column to the vip settings, create own tags, change days of vip, edit hit marker, edit trails, edit beams, edit glows, edit sounds, edit adverts, edit icons
+`main_menus.cfg` | Allow to you edit main vip (**/vip**) & vip settings (**/vipsettings**) menus
+`main_plugin.cfg` | Allow to add new column to the vip settings, create own tags, change days of vip, edit hit marker, edit trails, edit beams, edit glows, edit sounds, edit adverts, edit icons
 `weapons.cfg` | Allow to you edit/add more weapons to gun menu
 `files_to_download.ini` | Allow to add new models/sound/materials to download table
 `backpacks_modules.cfg` | Allow to edit/add new backpacks
 `balls_modules.cfg` | Allow to edit/add new balls
 `csgocrates_modules.cfg` | Allow to edit/add new crates, change price and add new items to crates
-`menus_modules.cfg` | Allow to edit nade trail colors, tracer colors, edit spawn/death effects, edit detonation effects
+`cosmeticeffects_modules.cfg` | Allow to edit nade trail colors, tracer colors, edit detonation effects
+`effects_modules.cfg` | Allow to edit spawn/death effects
 `moremodels_modules.cfg` | Allow to edit/add new models for vip players
 `musickits_modules.cfg` | Allow to edit/add new music kits
 `nadesmodels_modules.cfg` | Allow to edit/add new nades models
@@ -32,3 +33,4 @@ Config | Description
 `pets_modules.cfg` | Allow to edit/add new pets
 `skybox.ini` | Allow to edit/add new skyboxes
 `smokecolors_modules.cfg` | Allow to edit/add new smoke colors
+`specialrounds_modules.cfg` | Allow to edit/add new special rounds
