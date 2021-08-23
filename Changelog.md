@@ -1,5 +1,5 @@
 **`8.2 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
-* Fixed More modules module `1.5`
+* Fixed More models modules module `1.5`
 * Update in Special Rounds module
 * Changed some names of configs
 * Fixed some little bugs
