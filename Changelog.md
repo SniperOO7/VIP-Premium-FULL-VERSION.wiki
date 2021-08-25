@@ -1,3 +1,6 @@
+**`8.3 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Added more language options to important menus
+
 **`8.2 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 * Option to set animation to your parachute
 * Fixed More models modules module `1.5`
