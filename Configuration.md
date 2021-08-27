@@ -16,7 +16,7 @@
 
 Config | Description
 ---|---
-`classes.cfg` | Allow to you create new vip classes and menu with listed features
+`classes.cfg` | Allow to you create new vip classes and menu with listed features and payment options menus
 `main_menus.cfg` | Allow to you edit main vip (**/vip**) & vip settings (**/vipsettings**) menus
 `main_plugin.cfg` | Allow to add new column to the vip settings, create own tags, change days of vip, edit hit marker, edit trails, edit beams, edit glows, edit sounds, edit adverts, edit icons
 `weapons.cfg` | Allow to you edit/add more weapons to gun menu
