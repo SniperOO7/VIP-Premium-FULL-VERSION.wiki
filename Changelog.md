@@ -1,4 +1,5 @@
 **`8.3 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+* Added payment menus to the vip plugin
 * Added more language options to important menus
 
 **`8.2 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
