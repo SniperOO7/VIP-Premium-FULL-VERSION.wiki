@@ -28,9 +28,13 @@ sm_setvip "STEAM_0:1:60748965" "10" "1" //player will get VIP class with ID 1 on
 - `"VIP_Classes"`
 - "name" - name in menu
 - "flag" - flag that will player get (max is 20) [click here](https://wiki.alliedmods.net/Checking_Admin_Flags_(SourceMod_Scripting))
+- `"VIP_buymenu"`
+- first column will be your payment option
+- second column (example "VIP") have to be same as in `VIP_Classes` ("name")
+- other column are same as always
 - `"VIP_benefits"`
 - first column (example "VIP") have to be same as in `VIP_Classes` ("name")
-- other column are same as alwayes
+- other column are same as always
 
 ***
 
