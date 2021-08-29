@@ -53,6 +53,75 @@ sm_setvip "STEAM_0:1:60748965" "10" "1" //player will get VIP class with ID 1 on
                 "buy_menu" 	"1" //buy menu for the class (1 = enabled, 0 = disabled)
 	}
 }
+"VIP_buymenu" //VIP buy menu (don't change this!)
+{
+	"Paypal" //payment option (you can write here what you want)
+	{
+		"VIP" //there use same name as in "VIP_Classes" (mean line "name")
+		{
+			"1" //number of line in menu
+			{
+				"EN"		"VIP cost X €" //text in the menu in defined language
+				"CZ"		"VIP stojí X €"
+				"SK"		"VIP stojí X €"
+			}
+			"2"
+			{
+				"EN"		"More info can be find: www.website.com"
+				"CZ"		"Více informací na: www.website.com"
+				"SK"		"Více informací na: www.website.com"
+			}
+			"3"
+			{
+				"EN"		"Your steamid is: -steamid-" //-steamid- = will automaticly write player steamid
+				"CZ"		"Tvoje steamid: -steamid-"
+				"SK"		"Tvoje steamid: www.website.com"
+			}
+		}
+		"VIP+"
+		{
+			"1"
+			{
+				"EN"		"VIP+ cost X €"
+				"CZ"		"VIP+ stojí X €"
+				"SK"		"VIP+ stojí X €"
+			}
+			"2"
+			{
+				"EN"		"More info can be find: www.website.com"
+				"CZ"		"Více informací na: www.website.com"
+				"SK"		"Více informací na: www.website.com"
+			}
+			"3"
+			{
+				"EN"		"Your steamid is: -steamid-"
+				"CZ"		"Tvoje steamid: -steamid-"
+				"SK"		"Tvoje steamid: www.website.com"
+			}
+		}
+		"VIP extra"
+		{
+			"1"
+			{
+				"EN"		"VIP extra cost X €"
+				"CZ"		"VIP extra stojí X €"
+				"SK"		"VIP extra stojí X €"
+			}
+			"2"
+			{
+				"EN"		"More info can be find: www.website.com"
+				"CZ"		"Více informací na: www.website.com"
+				"SK"		"Více informací na: www.website.com"
+			}
+			"3"
+			{
+				"EN"		"Your steamid is: -steamid-"
+				"CZ"		"Tvoje steamid: -steamid-"
+				"SK"		"Tvoje steamid: www.website.com"
+			}
+		}  
+	}
+}
 "VIP_benefits" //VIP benefits menu (don't change this!)
 {
 	"VIP" //there use same name as in "VIP_Classes" (mean line "name")
