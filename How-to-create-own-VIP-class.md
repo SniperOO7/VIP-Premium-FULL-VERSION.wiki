@@ -45,6 +45,8 @@ sm_setvip "STEAM_0:1:60748965" "10" "1" //player will get VIP class with ID 1 on
 	{
 		"name"		"VIP" //name in menu
 		"flag"		"0,15,16" //flag that will player get (max is 20) https://wiki.alliedmods.net/Checking_Admin_Flags_(SourceMod_Scripting)
+                "benefits_menu" "1" //benefits menu for the class (1 = enabled, 0 = disabled)
+                "buy_menu" 	"1" //buy menu for the class (1 = enabled, 0 = disabled)
 	}
 }
 "VIP_benefits" //VIP benefits menu (don't change this!)
@@ -53,35 +55,51 @@ sm_setvip "STEAM_0:1:60748965" "10" "1" //player will get VIP class with ID 1 on
 	{
 		"1" //number of benefit
 		{
-			"name"		"[VIP] before name"
+			"EN"		"[VIP] before name" //default (don't delete it)
+			"CZ"		"[VIP] před jménem"
+			"SK"		"[VIP] před jménem"
 		}
 		"2"
 		{
-			"name"		"VIP can change benefits settings"
+			"EN"		"VIP can change benefits settings"
+			"CZ"		"VIP si může měnit výhody"
+			"SK"		"VIP si může měnit výhody"
 		}
 		"3"
 		{
-			"name"		"Special models for T and CT"
+			"EN"		"Special models for T and CT"
+			"CZ"		"Special modely za T a CT"
+			"SK"		"Special modely za T a CT"
 		}
 		"4"
 		{
-			"name"		"Bonus HP, ARMOR and NADE"
+			"EN"		"Bonus HP, ARMOR and NADE"
+			"CZ"		"Bonus HP, ARMOR a NADE"
+			"SK"		"Bonus HP, ARMOR a NADE"
 		}
 		"5"
 		{
-			"name"		"More HP for kill +5 HP"
+			"EN"		"More HP for kill +5 HP"
+			"CZ"		"Více HP za kill +5 HP"
+			"SK"		"Více HP za kill +5 HP"
 		}
 		"6"
 		{
-			"name"		"More health = 110 HP"
+			"EN"		"More health = 110 HP"
+			"CZ"		"Má více životů = 110 HP"
+			"SK"		"Má více životů = 110 HP"
 		}
 		"7"
 		{
-			"name"		"Can turn on trail"
+			"EN"		"Can turn on trail"
+			"CZ"		"Může používat trail"
+			"SK"		"Může používat trail"
 		}
 		"8"
 		{
-			"name"		"And more on web: XXX"
+			"EN"		"And more on web: XXX"
+			"CZ"		"Více na webu: XXX"
+			"SK"		"Více na webu: XXX"
 		}
 	}
 }
