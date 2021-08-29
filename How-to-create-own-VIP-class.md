@@ -35,7 +35,7 @@ sm_setvip "STEAM_0:1:60748965" "10" "1" //player will get VIP class with ID 1 on
 - `"VIP_benefits"`
 - first column (example "VIP") have to be same as in `VIP_Classes` ("name")
 - other column are same as always
-**Warning:**
+- **Warning:**
 - config using GeoIP 2 code (like US, PL, DE etc..)
 
 ***
