@@ -9,8 +9,7 @@
 - [Result](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/How-to-add-more-pets#RESULT)
 
 # INSTRUCTIONS
-**You have to stick to the formation of the file:**
-- "name" - it's a name that will be displayed in the menu
+**You have to stick to the formation of the file**
 
 ***
 
