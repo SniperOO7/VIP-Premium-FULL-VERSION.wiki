@@ -16,18 +16,16 @@
 
 # EXAMPLE
 ```
-"VIP_benefits" //VIP benefits menu 
+"VIP_benefits" //VIP benefits menu (don't change this!)
 {
-	"9" //ID
+	"VIP" //there use same name as in "VIP_Classes" (mean line "name")
 	{
-		"name"		"Hi, this is test"
-	}
-}
-"VIPplus_benefits" //VIP+ benefits menu
-{
-	"9" //ID
-	{
-		"name"		"I hope this will help you"
+		"9" //number of benefit
+		{
+			"EN"		"Hi, this is test" //default (don't delete it)
+			"CZ"		"Ahoj, tohle je test"
+			"SK"		"Ahoj, tohle je test"
+		}
 	}
 }
 ```
