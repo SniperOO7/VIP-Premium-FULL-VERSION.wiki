@@ -1,3 +1,6 @@
+**`8.4 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- Better security fix
+
 **`8.3 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 * Fixed menus, fixed colored smokes, fixed problem with name in database
 * Added payment options (menus) for your players to the vip plugin
