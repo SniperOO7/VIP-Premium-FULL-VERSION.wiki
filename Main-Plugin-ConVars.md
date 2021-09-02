@@ -3,6 +3,7 @@
 ### Main important settings
 ConVar | Description
 ---|---
+`sm_server_code` | Your special server code
 `sm_owner_of_steamid` | Steamid of the server owner (mean: steamid who bought the plugin)
 `sm_vip_system_trial` | Trial test VIP for players (using playtime vip module) <br />`1` = enabled<br />`0` = disabled
 
