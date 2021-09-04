@@ -1,4 +1,5 @@
 **`8.5 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- New update for smokecolors module (better smokes)
 - Turn off command when is feature disable
 - Update warning information messages
 
