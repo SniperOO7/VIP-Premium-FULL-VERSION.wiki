@@ -1,3 +1,8 @@
+**`8.6 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- Fixed bug with getting items in spectator (like guns, health shots etc..)
+- Added new ConVars for gunmenu 
+- Fixed bug with security system
+
 **`8.5 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 - New update for smokecolors module (better smokes)
 - Turn off command when is feature disable
