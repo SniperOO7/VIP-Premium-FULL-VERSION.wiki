@@ -4,6 +4,7 @@
 - Fixed bug with security system
 
 **`8.5 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- Added vipsystem to admin sourcemod menu (/admin)
 - New update for smokecolors module (better smokes)
 - Turn off command when is feature disable
 - Update warning information messages
