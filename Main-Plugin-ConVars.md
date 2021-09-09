@@ -142,6 +142,7 @@ ConVar | Description
 `sm_vip_guns_viptype` | Who can use gun menu ?
 `sm_vip_guns_halftime` | If you want reset gun menu and respawn on halftime<br />`1` = enabled<br />`0` = disabled
 `sm_vip_guns_menu` | Gun menu for VIP<br />`1` = enabled<br />`0` = disabled
+`sm_vip_guns_autoget` | Automaticky will give chosen weapon to the player every round<br />`1` = enabled<br />`0` = disabled
 `sm_vip_guns_rounds` | How long gun menu will not work (number have to be one number higher like: 3 + 1 = 3 rounds)
 `sm_vip_guns_timer` | How long gun menu will work from round start<br />`higer than 1` = time in sec<br />`1` = only buyzone<br />`0` = disabled
 `sm_vip_guns_used_gunmenu` | How many times, can VIP use gun menu<br />`higer than 0` = `X` times<br />`0` = infinity times
