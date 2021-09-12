@@ -22,8 +22,8 @@
     * If you find this error: `[SM] Exception reported: Error: Your server is not supported!`
     * Follow the instruction in solution
     * Solution:
-        1. Check your special code, if it's correct
-        2. Check if is your server verified
+        1. Check your special code, if it's correct (csgo/cfg/sourcemod/VIP-Premium_MainConfig.cfg)
+        2. Check if is your server verified (command /vipsystem)
         3. Last option is to contact me on the [steam](https://steamcommunity.com/id/Sniper-oo7/) or on discord `Sniperoo7#0258` and I will help you
 ### Why files not downloading ?
 * **Not working fastdownload or not synchronized fastdownload**
