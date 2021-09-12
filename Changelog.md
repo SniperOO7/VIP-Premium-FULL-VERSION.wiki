@@ -1,3 +1,6 @@
+**`8.7 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- New security update (verification system, some little fixes)
+
 **`8.6 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 - Fixed bug with getting items in spectator (like guns, health shots etc..)
 - Added new ConVars for gunmenu 
