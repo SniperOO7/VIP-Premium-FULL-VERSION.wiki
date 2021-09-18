@@ -1,3 +1,7 @@
+**`8.8 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- Fixed bug - (regeneration timer didn't work well)
+- Fixed bug - (in spectator team you can got deagle or healthshot..) 
+
 **`8.7 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 - New security update (verification system, some little fixes)
 
