@@ -1,3 +1,7 @@
+**`8.9 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- Added option to create/remove VIP codes (with code activator for players) -> many new options how to give players VIP
+- Fixed bug with times in control system
+
 **`8.8 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 - Fixed bug - (regeneration timer didn't work well)
 - Fixed bug - (in spectator team you can got deagle or healthshot..) 
