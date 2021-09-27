@@ -1,4 +1,8 @@
 # Main plugin
+### /activator
+**Description: `Opening the code activator for players.`**<br />
+**Permissions: `None.`**<br />
+
 ### /gun (aliases: /gunmenu /guns)
 **Description: `Opening the gun menu.`**<br />
 **Permissions: `VIP.`**<br />
