@@ -21,6 +21,12 @@ ConVar | Description
 `sm_custom_command_vip` | Custom commands of the vip main menu
 `sm_custom_command_vipsettings` | Custom commands of the vipsettings menu
 `sm_custom_command_vipsystem` | Custom commands of the admin vip menu
+`sm_custom_command_vipactivator` | Custom commands of the vip activator for players
+
+### VIP Activator
+ConVar | Description
+---|---
+`sm_vip_codeactivator` | VIP code activator for your players<br />`1` = enabled<br />`0` = disabled
 
 ### Infinity ammo
 ConVar | Description
