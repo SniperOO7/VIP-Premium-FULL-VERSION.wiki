@@ -1,3 +1,6 @@
+**`9.0 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- Fixed vip flags bug and added new natives
+
 **`8.9 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 - Added option for players to change their language in menus (mean in plugin)
 - Added option to create/remove VIP codes (with code activator for players) -> many new options how to give players VIP
