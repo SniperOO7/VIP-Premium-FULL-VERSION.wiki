@@ -1,3 +1,11 @@
+**`9.1 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- Automatic removing from database expired vip 
+- Automatic name correction in database, when vip player change his name
+- Healthshots now will be not remove everyround (it will give automaticly healthshot everytime when player don't have any)
+- New cvars (smoke, expiration)
+- Added support for Counter-Strike:Source
+- Fixed some bugs with database
+
 **`9.0 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 - Fixed vip flags bug and added new natives
 
