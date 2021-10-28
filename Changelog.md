@@ -1,5 +1,5 @@
 **`9.1 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
-- Automatic removing from database expired vip 
+- Automatic removing from database expired vip (2 options - first join remove (classic one) and second every map check)
 - Automatic name correction in database, when vip player change his name
 - Healthshots now will be not remove everyround (it will give automaticly healthshot everytime when player don't have any)
 - New cvars (smoke, expiration)
