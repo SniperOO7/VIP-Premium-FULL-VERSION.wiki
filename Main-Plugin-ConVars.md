@@ -6,7 +6,6 @@ ConVar | Description
 `sm_server_code` | Your special server code
 `sm_owner_of_steamid` | Steamid of the server owner (mean: steamid who bought the plugin)
 `sm_vip_system_trial` | Trial test VIP for players (using playtime vip module) <br />`1` = enabled<br />`0` = disabled
-`sm_vip_codeactivator` | VIP code activator <br />`1` = enabled<br />`0` = disabled
 `sm_vip_system_expiration` | Expiration of vip <br />`1` = automaticly remove vip from database<br />`0` = remove vip after player join in server again
 
 ### Custom Commands Cvars
