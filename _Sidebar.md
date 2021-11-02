@@ -35,7 +35,7 @@
    * [Holiday Events](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Holiday-Events-ConVars)
 
 ### Features
-* [List of features](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION#list-of-features)
+* [List of features](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION#list-of-features-full-version)
 
 ### Tutorials
 * Configs
