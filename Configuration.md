@@ -35,3 +35,4 @@ Config | Description
 `smokecolors_modules.cfg` | Allow to edit/add new smoke colors
 `csgocrates_modules.cfg` | Allow to edit/add new crates
 `specialrounds_modules.cfg` | Allow to edit/add new special rounds
+`holidayevents_modules.cfg` | Allow to edit/add new holiday events, gifts, npc etc..
