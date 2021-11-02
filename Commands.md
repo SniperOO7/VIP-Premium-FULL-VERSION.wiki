@@ -162,3 +162,8 @@
 **Description: `Open special round menu`**<br />
 **Permissions: `none.`**<br />
 **Module: `Special rounds module`**<br />
+
+### /holiday (aliases: /holidayevents)
+**Description: `Open holiday events settings`**<br />
+**Permissions: `flag ROOT.`**<br />
+**Module: `Holiday events module`**<br />
