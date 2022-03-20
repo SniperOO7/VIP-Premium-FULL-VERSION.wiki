@@ -1,3 +1,7 @@
+**`9.3 - 9.6 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- Fixed some old bugs
+- Code optimalization
+
 **`9.2 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 - New module holiday events
 - New better tags
