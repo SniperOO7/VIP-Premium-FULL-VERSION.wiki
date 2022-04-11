@@ -2,6 +2,7 @@
 - Some little fixs
 - Added new cvars (sm_custom_command_onlinevips, sm_vip_menu)
 - Added new command (/vips) - this will print to chat online vip players
+- Added new translation line ("only_vip_players")
 - New ghosts with many new features
 - New better money fix
 - New security thing
