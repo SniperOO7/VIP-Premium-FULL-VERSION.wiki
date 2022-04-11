@@ -24,6 +24,7 @@ ConVar | Description
 `sm_custom_command_vipsettings` | Custom commands of the vipsettings menu
 `sm_custom_command_vipsystem` | Custom commands of the admin vip menu
 `sm_custom_command_vipactivator` | Custom commands of the vip activator for players
+`sm_custom_command_onlinevips` | Custom commands of the vip list
 
 ### VIP Activator
 ConVar | Description
