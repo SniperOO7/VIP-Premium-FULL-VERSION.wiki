@@ -1,3 +1,9 @@
+**`9.7 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- Some little fixs
+- Added new cvars (sm_custom_command_onlinevips, sm_vip_menu)
+- Added new command (/vips) - this will print to chat online vip players
+- New security thing
+
 **`9.3 - 9.6 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 - Fixed some old bugs
 - Code optimalization
