@@ -11,6 +11,7 @@ ConVar | Description
 `sm_vip_system_trial` | Trial test VIP for players (using playtime vip module) <br />`1` = enabled<br />`0` = disabled
 `sm_vip_system_expiration` | Expiration of vip <br />`1` = automaticly remove vip from database<br />`0` = remove vip after player join in server again
 `sm_vip_menu` | Who can open VIP menu <br />`1` = everyone<br />`0` = only vip
+`sm_onedatabase` | `1` = If you want to use more servers with vip plugin for one database<br />`0` = disabled
 
 ### Custom Commands Cvars
 ConVar | Description
