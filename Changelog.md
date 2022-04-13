@@ -1,3 +1,9 @@
+**`9.8 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- Fixed some bugs
+- Better code creating
+- Added discord log (`sm_discordlog`, `sm_discordname`)
+- Added support for one database (more than 1 servers can use one database) `sm_onedatabase`
+
 **`9.7 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 - Some little fixs
 - Added new cvars (sm_custom_command_onlinevips, sm_vip_menu)
