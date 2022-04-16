@@ -251,13 +251,16 @@ ConVar | Description
 ---|---
 `sm_vip_shop_viptype` | Who can use shop ?
 `sm_vip_shop` | Shop for VIP<br />`1` = enabled<br />`0` = disabled
-`sm_vip_shop_deagle` | Price of Deagle
+`sm_vip_shop_deagle` | Price of Deagle<br />`0` = disabled
 `sm_vip_shop_getcredit` | How much credits VIP get for kill
-`sm_vip_shop_gravity` | Price of Gravity
-`sm_vip_shop_hp` | Price of HP
+`sm_vip_shop_gravity` | Price of Gravity<br />`0` = disabled
+`sm_vip_shop_hp` | Price of HP<br />`0` = disabled
 `sm_vip_shop_maxusage` | Max usages in one round
-`sm_vip_shop_nades` | Price of Nades
-`sm_vip_shop_speed` | Price of Speed
+`sm_vip_shop_nades` | Price of Nades<br />`0` = disabled
+`sm_vip_shop_speed` | Price of Speed<br />`0` = disabled
+`sm_vip_shop_speed_amount` | Amout of the speed from the shop<br />`0` = disabled
+`sm_vip_shop_gravity_amount` | Amout of the gravity from the shop<br />`0` = disabled
+`sm_vip_shop_hp_amount` | Amout of the hp from the shop<br />`0` = disabled
 
 ### Sound menu
 ConVar | Description
