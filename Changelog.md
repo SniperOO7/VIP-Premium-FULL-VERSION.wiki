@@ -1,3 +1,7 @@
+**`9.9 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- Fixed bug with connection
+- Added new natives
+
 **`9.8 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 - Fixed some bugs
 - Better code creating
