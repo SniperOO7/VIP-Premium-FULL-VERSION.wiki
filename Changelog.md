@@ -3,6 +3,9 @@
 - Better code creating
 - Added discord log (`sm_discordlog`, `sm_discordname`)
 - Added support for one database (more than 1 servers can use one database) `sm_onedatabase`
+- Added web support (PHP code that sending vip codes to the custumer e-mail)
+- Added discord support (creating vip codes trough the discord)
+- Fixed vip shop, fixed ghost module
 
 **`9.7 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 - Some little fixs
