@@ -1,3 +1,7 @@
+**`10.0 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- Fixed little bug
+- Fixed money fix, case opening, fixed spawnball, added support for zephyrus store
+
 **`9.9 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 - Fixed bug with connection
 - Added new natives
