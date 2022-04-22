@@ -3,6 +3,14 @@
 **Description: `Opening the code activator for players.`**<br />
 **Permissions: `None.`**<br />
 
+### /viplist
+**Description: `List of vip players online on server.`**<br />
+**Permissions: `None.`**<br />
+
+### /playersetting
+**Description: `Setttings for normal/vip players to hide special effects/pets.`**<br />
+**Permissions: `None.`**<br />
+
 ### /gun (aliases: /gunmenu /guns)
 **Description: `Opening the gun menu.`**<br />
 **Permissions: `VIP.`**<br />
