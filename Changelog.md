@@ -1,3 +1,7 @@
+**`10.1 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- Added new command /playersetting
+- Added option to hide trails, beams, effects, cosmetic effects etc.. for players
+
 **`10.0 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 - Fixed little bug
 - Fixed money fix, case opening, fixed spawnball, added support for zephyrus store
