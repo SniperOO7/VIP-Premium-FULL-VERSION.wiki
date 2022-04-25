@@ -1,3 +1,11 @@
+**`10.2 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- Update for restriction plugin (you can define how many players can use the gun = example: 1 gun for X players)
+- Update for capes (new natives, new keyvalue, I will upload some models so you can try by your self..)
+- Update for holidayevents (new natives and some little fix, I will upload some models so you can try by your self..)
+- Update for main plugin (you will be able to see which modules are active and many more - picture below)
+- Update for rollthedice (added gravity, some code change)
+- Update for store (added menu for set/give coins to players, better code optimization)
+
 **`10.1 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 - Added new command /playersetting
 - Added option to hide trails, beams, effects, cosmetic effects etc.. for players
