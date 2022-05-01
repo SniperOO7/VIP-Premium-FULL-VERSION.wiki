@@ -1,3 +1,6 @@
+**`10.3 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
+- Fixed little bug
+
 **`10.2 - Armored`** [(TOP)](https://github.com/SniperOO7/VIP-Premium-FULL-VERSION/wiki/Changelog)
 - Update for restriction plugin (you can define how many players can use the gun = example: 1 gun for X players)
 - Update for capes (new natives, new keyvalue, I will upload some models so you can try by your self..)
